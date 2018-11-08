@@ -18,9 +18,10 @@ This can only be run by someone with developer credentials on Transifex.
 
 For the time being, we are not pulling everything that scratch-l10n is configured to request -- we just want the editor project's translations. 
  
-Sync editor translations (with `-f` to force update)
+Sync editor translations (with `-f` to force update; then with `-s` to fetch the source language, English)
 ```
 > tx pull -r 'scratch-editor.*' -f
+> tx pull -r 'scratch-editor.*' -s
 ```
 ### Adding new languages
 
