@@ -27,7 +27,7 @@ When a language reaches 100% translated, it can be added to the menu.
   * an entry in customLocales if the locale is not included in the react-intl (See Note 2)
   * an entry in `rtlLocales` if the language is right-to-left
 
-_Note 1: always use the name of the language **as written in the language itself, using the language's most common scrip_**. Example: Amharic is written 'አማርኛ'. We may need to contact the translators for this; Wikipedia is also useful. (If it's a language that has been translated on www, the name should be in the `wwwLocales` object already.) [Omniglot language names](https://www.omniglot.com/language/names.htm) is also helpful._
+_Note 1: always use the name of the language **as written in the language itself, using the language's most common scrip**_. Example: Amharic is written 'አማርኛ'. We may need to contact the translators for this; Wikipedia is also useful. (If it's a language that has been translated on www, the name should be in the `wwwLocales` object already.) [Omniglot language names](https://www.omniglot.com/language/names.htm) is also helpful._
 
 2. Edit `src/index.js`, to add
   * an 'import' line, and
