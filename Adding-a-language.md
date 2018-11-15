@@ -13,11 +13,11 @@ lang_map = zh_CN:zh-cn, zh_TW:zh-tw, pt_BR:pt-br, es_419:es-419, aa_DJ:aa-dj
 ```
 If you add a new language with locale, add it to this line to define the new filename.
 
-#### Confirm new languages
+## Confirm new languages
 
 Confirm language addition by examining the contents of `editor/<blocks, or another project>/<locale>.json`.
 
-#### Update the supported locales
+## Update the supported locales
 
 When a language reaches 100% translated, it can be added to the menu. 
 
