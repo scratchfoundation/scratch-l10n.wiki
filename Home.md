@@ -10,7 +10,7 @@ Strings in the source are localized by using the `FormattedMessage` jsx componen
 
 ## Updating the current translations
 
-_Note that these instructions are often followed after following those at https://github.com/LLK/scratch-gui/wiki/Localization-notes ._
+_Note that these instructions are often followed after following those at https://github.com/LLK/scratch-gui/wiki/Localization ._
 
 This can only be run by someone with developer credentials on Transifex.
 
