@@ -8,6 +8,12 @@ There are two parts to localizing a new repository, extracting the source string
 
 Strings in the source are localized by using the `FormattedMessage` jsx component or calling `formatMessage`, and they can also be defined with `defineMessages`.
 
+## Adding new languages
+
+See [Adding a language](https://github.com/LLK/scratch-l10n/wiki/Adding-a-language). 
+
+If you are adding a language, do so before updating the translations (below).
+
 ## Updating the current translations
 
 _Note that these instructions are often followed after following those at https://github.com/LLK/scratch-gui/wiki/Localization ._
@@ -23,10 +29,6 @@ Sync editor translations (with `-f` to force update; then with `-s` to fetch the
 > tx pull -r 'scratch-editor.*' -f
 > tx pull -r 'scratch-editor.*' -s
 ```
-### Adding new languages
-
-See [Adding a language](https://github.com/LLK/scratch-l10n/wiki/Adding-a-language)
-
 
 ### Test translations
 
