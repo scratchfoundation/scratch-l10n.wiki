@@ -1,36 +1,40 @@
-## Pull new languages
+## Add the language to supported-locales.js
+1. Add an entry to the `locales` const.
 
-If there are new languages, pull those resources:
+_Note: always use the name of the language **as written in the language itself, using the language's most common scrip**_. Example: Amharic is written 'አማርኛ'. We may need to contact the translators for this; Wikipedia is also useful.[Omniglot language names](https://www.omniglot.com/language/names.htm) is also helpful. It should be inserted in the list alphabetically according to how the name sounds. For example, Japanese sounds like 'Nihon', so it's between 'Nederlands' and 'Norsk'._
+
+2. Add an entry to the `rtlLocales` if the language is right-to-left.
+
+## Add locale data for the language
+`react-intl` requires the predefined `locale-data` for any language being used. It defines the defaults for things like dates, numbers, etc. `react-intl` already defines locale-data for many of the world's languages. You can see the full list at https://unpkg.com/react-intl/locale-data/ Note that it is by language code, the locale data files usually include regional variations as well.
+
+1. If the language is in `react-intl/locale-data`
+    * add an import for the language to `src/index.js`
+    * add the imported language to `localeData` for export.
+2. If the language is not in `react-intl/locale-data` we need to define a custom locale for it. Since we don't actually have the resources to translate and maintain everything that is in a locale-data file, we usually pick a 'parent' locale and use that one.
+    * Add an entry in `customLocales` in `src/supported-locales.js`. If the parent language is not obvious, or potentially a sensitive issue, just use English. There are very few places that Scratch uses this data in any case.
+    * If the parent language is not one that is already in supported locales, add the import/export for it in `src/index.js`
+
+## Handle regional variations
+In general Scratch tries to avoid regional variations of languages. For example, there is only one version of English, not en-US, eb-GB etc. If the language does have a country code, then the transifex locale will be in the form `lang_COUNTRY`. Browsers expect the locale to be in the form `lang-country` with a dash instead of underscore. We need to have a mapping between the two forms.
+1. Add a new entry to `localeMap` in `src/supported-locales.js`. Format is `'<browser-locale-string>': '<Transifex locale string>'`
+2. Add a new entry to the lang_map list in `.tx/config` [Note: we are moving away from the transifex command line tools, so eventually this will be unecessary]
+
+## Pull updated language translations
+Use npm to run the script that pulls any new translations based on the languages in `supported-locales.js`.
+```
+> npm run pull:editor
+```
+
+Test the translations
+```
+> npm run test
+```
+
+***
+
+### Manually pulling translations for a language
+We are deprecating the transifex `tx` command line tools, but if you wanted to manually update a particular language you would run:
 ```
 > tx pull -r 'scratch-editor.*' -l <locale>
 ```
-
-_You will need to run the command above for each new language being added._
-
-For the most part Scratch avoids having languages with locales. If you do add a language with locale you will need to edit the `.tx/config` file. In Transifex locale codes are of the form `lang_LOC`, for example `pt_BR`. Browsers expect the locale codes to be of the form `lang-loc`, with a dash instead of underscore. In the tx/config file there is a mapping from the transifex code to the one that we want for the browser. Currently the line looks like:
-```
-lang_map = zh_CN:zh-cn, zh_TW:zh-tw, pt_BR:pt-br, es_419:es-419, aa_DJ:aa-dj
-```
-If you add a new language with locale, add it to this line to define the new filename.
-
-## Confirm new languages
-
-Confirm language addition by examining the contents of `editor/<blocks, or another project>/<locale>.json`.
-
-## Update the supported locales
-
-When a language reaches 100% translated, it can be added to the menu. 
-
-1. Edit `src/supported-locales.js`, to add
-  * an entry for the language in the `locales` const. (ordered phonetically, e.g. Finnish, is 'Suomi' in Finnish, so it is before Swedish (Svenska), not French (Français))
-  * an entry in the `localeMap` if the language includes locale
-  * an entry in customLocales if the locale is not included in the react-intl (See Note 2)
-  * an entry in `rtlLocales` if the language is right-to-left
-
-_Note 1: always use the name of the language **as written in the language itself, using the language's most common scrip**_. Example: Amharic is written 'አማርኛ'. We may need to contact the translators for this; Wikipedia is also useful. (If it's a language that has been translated on www, the name should be in the `wwwLocales` object already.) [Omniglot language names](https://www.omniglot.com/language/names.htm) is also helpful._
-
-2. Edit `src/index.js`, to add
-  * an 'import' line, and
-  * an entry in the `localeData` array
-
-_Note 2: check that the react-intl library includes your locale. If it doesn't define a new custom locale, using a locale that is in react-intl as the parent locale. Include the parent locale in the localeData array if it isn't already there._
