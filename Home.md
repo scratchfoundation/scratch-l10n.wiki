@@ -37,7 +37,6 @@ or
 > npm run pull:blocks
 ```
 etc.
-```
 
 ### Test translations
 
