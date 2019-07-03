@@ -1,0 +1,49 @@
+# Overview
+The Scratch Coding cards are a set of activities to get started with Scratch creating projects like interactive games, stories, music, and animations. The full set of cards is available on the [Ideas](https://scratch.mit.edu/ideas) page. Several of the activities are also featured as Tutorials. The cards are available for translation in multiple formats. [Instructions for downloading](#coding-card-files) the files and details on the different formats are below.
+
+## How to help
+### Sign up for Transifex (Scratch Translators)
+If you'd like to help with translating the cards, the first step is to sign up for Transifex if you don't already have an account. While the cards are not in a format that can be translated online, we still use Transifex as the place where we announce new resources, deadlines and have discussions.
+1. Sign up for a free [Transifex](https://www.transifex.com) translator account. See the [Transifex Getting Started Guide](https://docs.transifex.com/getting-started/translators/) for more details. _Note that Scratch generally does not split language by locale, so make sure you are a translator for the general form of your language. For example, if you can translate to French, make sure you sign up to translate French, and not just French (France)._
+2. Once you have your transifex account, join the Scratch Translators team. Go to the [Scratch Coding Cards project](https://www.transifex.com/llk/scratch-coding-cards/) and click the "Help Translate..." button to join the team. 
+ 
+### Coordinating with other translators
+The Scratch team will post an announcement when there are new versions of the cards, or new sets of cards. Since translating the cards will mostly take place offline it's useful to coordinate with other translators so you don't end up translating the same cards. If you're planning on translating a set of cards we recommend starting a discussion for your language in transifex letting everyone know which cards you're going to work on.
+1. Go to the Scratch Translators team [discussions](https://www.transifex.com/llk/teams/60938/discussions/): https://www.transifex.com/llk/teams/60938/discussions/
+2. Click the 'New Discussion' button to start a discussion, and select your language from the language dropdown (this will notify other translators for that language, but not other languages)
+3. Say which sets of cards you're going to work on.
+
+Sometimes it's helpful to have more real-time discussions with other translators. You can also join our [Slack](https://join.slack.com/t/translatescratch/shared_invite/enQtNDI0MjY1Mzk4MjcyLTQ3ODczZDkyMzRhODNkN2JjN2QzNzJjY2NkYzYwOTY4YjY5MzNkMjY4YTVlNmY4OWYzNWZhNDE2ZWFiNTU5MDc) community. There are channels for languages (feel free to set one up for your language if there isn't one). Questions and discussions relevant to more than one language can be added in the General channel.
+
+# Coding Card Files
+You can choose which format you want to translate based on what software you have available. You only need to translate one of the formats, they are all identical.
+## InDesign
+We do not expect many people to have Adobe InDesign, so we provide other formats. However, InDesign is the tool used by the Scratch team and we provide the files for anyone that does have access to InDesign. All the cards are available on the Scratch [resources server](https://resources.scratch.mit.edu/?prefix=source/cards/InDesign-files/) in the [InDesign-files](https://resources.scratch.mit.edu/?prefix=source/cards/InDesign-files/) folder. You can browse the files, but it it probably easier to download the zip file corresponding to a card deck that to download each of the files individually. You will need to fix links the first time you open the `.indd` file.
+
+## Slide Formats
+The cards are also available as Google Slides and PowerPoint slides (links coming soon). Again, they are identical, so use whichever format is more convenient for you.
+
+## PDF
+If you can edit PDF directly, such as with Adobe Acrobat, you can also translate the PDF files directly. They are available on the Ideas page, or on the [resources server](https://resources.scratch.mit.edu/?prefix=www/cards/en/). The current translations of the cards are also on the [resources server by language code](https://resources.scratch.mit.edu/?prefix=www/cards/)
+
+## Priority
+Several of the activities are also featured individually on the Ideas page. These are the ones that should be translated first. They include:
+* Animate a Name
+* Animate a Character
+* Make Music
+* Create a Story
+* Make a Chase Game
+* Video Sensing
+* Make it Fly (coming soon)
+* Pong Game
+
+## Getting your translation published on the Scratch Website
+Send an email to translate@scratch.mit.edu with attached PDF files, or a link to a shared folder that contains the translated files. This will get it into the tracking system to get added to the site. 
+You can also post a response to your original discussion with a link if you want to make the translations available to others before they get added to the site.
+  
+# Translating Tips
+Will be working on this section in the coming months.
+* Do translate say or think bubbles
+* [Document ways to generate block images instead of screenshots]
+* more...
+
