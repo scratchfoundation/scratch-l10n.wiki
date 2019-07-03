@@ -1,5 +1,5 @@
 # Overview
-The Scratch Coding cards are a set of activities to get started with Scratch creating projects like interactive games, stories, music, and animations. The full set of cards is available on the [Ideas](https://scratch.mit.edu/ideas) page. Several of the activities are also featured as Tutorials. The cards are available for translation in multiple formats. [Instructions for downloading](#coding-card-files) the files and details on the different formats are below.
+The Scratch Coding cards are a set of activities to get started with Scratch creating projects like interactive games, stories, music, and animations. The full set of cards is available on the [Ideas](https://scratch.mit.edu/ideas) page. Several of the activities are also featured as Tutorials. The cards are available for translation in multiple formats. [Instructions for downloading](#downloading-the-coding-card-files) the files and details on the different formats are below.
 
 ## How to help
 ### Sign up for Transifex (Scratch Translators)
@@ -15,15 +15,15 @@ The Scratch team will post an announcement when there are new versions of the ca
 
 Sometimes it's helpful to have more real-time discussions with other translators. You can also join our [Slack](https://join.slack.com/t/translatescratch/shared_invite/enQtNDI0MjY1Mzk4MjcyLTQ3ODczZDkyMzRhODNkN2JjN2QzNzJjY2NkYzYwOTY4YjY5MzNkMjY4YTVlNmY4OWYzNWZhNDE2ZWFiNTU5MDc) community. There are channels for languages (feel free to set one up for your language if there isn't one). Questions and discussions relevant to more than one language can be added in the General channel.
 
-# Coding Card Files
+# Downloading the Coding Card Files
 You can choose which format you want to translate based on what software you have available. You only need to translate one of the formats, they are all identical.
-## InDesign
+### InDesign
 We do not expect many people to have Adobe InDesign, so we provide other formats. However, InDesign is the tool used by the Scratch team and we provide the files for anyone that does have access to InDesign. All the cards are available on the Scratch [resources server](https://resources.scratch.mit.edu/?prefix=source/cards/InDesign-files/) in the [InDesign-files](https://resources.scratch.mit.edu/?prefix=source/cards/InDesign-files/) folder. You can browse the files, but it it probably easier to download the zip file corresponding to a card deck that to download each of the files individually. You will need to fix links the first time you open the `.indd` file.
 
-## Slide Formats
+### Slide Formats
 The cards are also available as Google Slides and PowerPoint slides (links coming soon). Again, they are identical, so use whichever format is more convenient for you.
 
-## PDF
+### PDF
 If you can edit PDF directly, such as with Adobe Acrobat, you can also translate the PDF files directly. They are available on the Ideas page, or on the [resources server](https://resources.scratch.mit.edu/?prefix=www/cards/en/). The current translations of the cards are also on the [resources server by language code](https://resources.scratch.mit.edu/?prefix=www/cards/)
 
 ## Priority
