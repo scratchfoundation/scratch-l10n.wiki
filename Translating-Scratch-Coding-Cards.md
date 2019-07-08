@@ -48,5 +48,6 @@ You can also post a response to your original discussion with a link if you want
 # Translating Tips
 [We will be adding tips and FAQ here.]
 * Translate phrases in the "say" or "think" bubbles
+* Some people have found it easier to generate images of block stacks using the discussion blocks plugin https://scratchblocks.github.io/
 
 
