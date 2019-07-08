@@ -28,7 +28,7 @@ The cards are also available as [Google Slides](https://drive.google.com/drive/f
 If you start with the Google Slides, make copies of the English source versions, then edit your copies with your translation. Make your versions viewable by anyone with the link, and then send the link in an email to translate@scratch.mit.edu when they are ready to be published.
 
 ### PDF
-If you can edit PDF directly, such as with Adobe Acrobat, you can also translate the PDF files directly. They are available on the [resources server](https://resources.scratch.mit.edu/?prefix=www/cards/en/). The current translations of the cards are also on the [resources server by language code](https://resources.scratch.mit.edu/?prefix=www/cards/)
+If you can edit PDF directly (such as with Adobe Acrobat), you can also translate the PDF files directly. They are available on the [resources server](https://resources.scratch.mit.edu/?prefix=www/cards/en/). The current translations of the cards are also on the [resources server by language code](https://resources.scratch.mit.edu/?prefix=www/cards/)
 
 ## Priority
 Several of the activities are featured individually on the Ideas page. These are the ones that should be translated first. They include:
@@ -39,14 +39,14 @@ Several of the activities are featured individually on the Ideas page. These are
 * Make a Chase Game
 * Video Sensing
 * Make it Fly (coming soon)
-* Pong Game
+* Pong Game (coming soon)
 
 ## Getting your translation published on the Scratch Website
 Send an email to translate@scratch.mit.edu with attached PDF files, or a link to a shared folder that contains the translated files. This will get it into the tracking system to get added to the site. 
 You can also post a response to your original discussion with a link if you want to make the translations available to others before they get added to the site.
   
 # Translating Tips
-[We will be adding tips and FAQ heres.]
+[We will be adding tips and FAQ here.]
 * Translate phrases in the "say" or "think" bubbles
 
 
