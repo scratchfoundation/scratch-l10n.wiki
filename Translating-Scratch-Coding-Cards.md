@@ -23,7 +23,7 @@ You can choose which format you want to translate based on what software you hav
 We do not expect many people to have Adobe InDesign, so we provide other formats. However, InDesign is the tool used by the Scratch team and we provide the files for anyone that does have access to InDesign. All the cards are available on the Scratch [resources server](https://resources.scratch.mit.edu/?prefix=source/cards/InDesign-files/) in the [InDesign-files](https://resources.scratch.mit.edu/?prefix=source/cards/InDesign-files/) folder. You can browse the files, but it it probably easier to download the zip file corresponding to a card deck that to download each of the files individually. You will need to fix links the first time you open the `.indd` file.
 
 ### Slide Formats
-The cards are also available as [Google Slides](https://drive.google.com/drive/folders/1dlxzQzsWqEdQpA9r7m0PZr_KnY0jA4D6) and [PowerPoint slides] (https://resources.scratch.mit.edu/?prefix=source/cards/Powerpoint-files/). These files are identical, so use whichever format is more convenient for you.
+The cards are also available as [Google Slides](https://drive.google.com/drive/folders/1dlxzQzsWqEdQpA9r7m0PZr_KnY0jA4D6) and [PowerPoint slides](https://resources.scratch.mit.edu/?prefix=source/cards/Powerpoint-files/). These files are identical, so use whichever format is more convenient for you.
 
 If you start with the Google Slides, make copies of the English source versions, then edit your copies with your translation. Make your versions viewable by anyone with the link, and then send the link in an email to translate@scratch.mit.edu when they are ready to be published.
 
