@@ -1,5 +1,5 @@
 # Overview
-You can translate the Scratch Coding Cards. Scratch Coding Cards show how to create Scratch project (such as how to create a story or a make chase game). Each set of cards has a different theme. The cards are available for students and educators on the [Ideas](https://scratch.mit.edu/ideas) page.
+You can translate the Scratch Coding Cards. Scratch Coding Cards show how to create Scratch projects (such as how to create a story or a make chase game). Each set of cards has a different theme. The cards are available for students and educators on the [Ideas](https://scratch.mit.edu/ideas) page.
 
 As a translator, you can choose between four different file formats for translation, whichever format is best for you. [Instructions for downloading](#downloading-the-coding-card-files) the files and details on the different formats are below.
 
