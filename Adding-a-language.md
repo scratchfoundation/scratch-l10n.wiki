@@ -30,6 +30,8 @@ Test the translations
 ```
 > npm run test
 ```
+## Bump minor version number
+In `package.json`, increase the minor version number for the `version` key by one. E.g., change "3.1.0" to "3.2.0". (The third number will be automatically replaced by npm when we merge to master.)
 
 # Update scratch-blocks
 [scratch-blocks](https://github.com/LLK/scratch-blocks/) depends on scratch-l10n for the list of languages, but maintains it's own translation strings. When a new version of scratch-l10n is published that includes new languages, the l10n dependency in scratch-blocks must be updated. Follow the instructions in the [scratch-blocks wiki](https://github.com/LLK/scratch-blocks/wiki/Localization#adding-languages) to add languages to scratch-blocks.
@@ -45,9 +47,6 @@ Then commit these changes.
 # Update Scratchr2
 The list of languages in scratchr2 must also be updated.
 Update `LANGUAGES` in `settings/base.py` using the information in `supported-locales.js`. Also update the version of scratchr2_translations to the one just committted.
-
-# Bump minor version number
-In `package.json`, increase the minor version number for the `version` key by one. E.g., change "3.1.0" to "3.2.0". (The third number will be automatically replaced by npm when we merge to master.)
 
 ***
 
