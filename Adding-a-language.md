@@ -48,6 +48,8 @@ Then commit these changes.
 The list of languages in scratchr2 must also be updated.
 Update `LANGUAGES` in `settings/base.py` using the information in `supported-locales.js`. Also update the version of scratchr2_translations to the one just committted.
 
+# Update scratch-www if needed
+Www has it's own version of [custom-locales](https://github.com/LLK/scratch-www/blob/develop/custom-locales.json). If we needed to edit l10n custom-locales, make sure the same change is made on www.
 ***
 
 ### Manually pulling translations for a language
