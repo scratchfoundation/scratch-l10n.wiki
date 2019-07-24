@@ -4,19 +4,23 @@ Very much a work in progress. Starting off with a few notes.
 # Getting Started
 Thanks for offering to volunteer!
 
-1. Join our translation platform: The Scratch program and website are translated using the [Transifex](https://www.transifex.com/llk/public/) service. It lets registered translators suggest and edit the translations. To translate part of Scratch interface or website, you have to sign up for a free Translator account at Transifex. Please see the Transifex [Getting Started Guide](https://docs.transifex.com/getting-started/translators/) for more details.
+### Join our translation platform 
+The Scratch program and website are translated using the [Transifex](https://www.transifex.com/llk/public/) service. It lets registered translators suggest and edit the translations. To translate part of Scratch interface or website, you have to sign up for a free Translator account at Transifex. Please see the Transifex [Getting Started Guide](https://docs.transifex.com/getting-started/translators/) for more details.
  
 Once signed up you can return to the [Scratch Editor project](https://www.transifex.com/llk/scratch-editor/), and click the "Help Translate..." button to join the Scratch Translators team on Transifex. Once you're on the team you'll be able to translate all the Scratch Projects including the Scratch Website, Legacy and Videos in addition to the Editor.
  
  You can find more information on this page:
 http://en.scratch-wiki.info/wiki/How_to_Translate_Scratch
 
-2. Join our new [Scratch Translator Slack Community](https://join.slack.com/t/translatescratch/shared_invite/enQtNDI0MjY1Mzk4MjcyLTQ3ODczZDkyMzRhODNkN2JjN2QzNzJjY2NkYzYwOTY4YjY5MzNkMjY4YTVlNmY4OWYzNWZhNDE2ZWFiNTU5MDc) for translators. We recently set this up as an experiment to allow volunteers to connect with each other and discuss translation challenges. 
+### Join our Slack Community
+We set up a [Scratch Translator Slack Community](https://join.slack.com/t/translatescratch/shared_invite/enQtNDI0MjY1Mzk4MjcyLTQ3ODczZDkyMzRhODNkN2JjN2QzNzJjY2NkYzYwOTY4YjY5MzNkMjY4YTVlNmY4OWYzNWZhNDE2ZWFiNTU5MDc) for translators. It allows volunteers to connect with each other and discuss translation challenges. 
 
 If you have further questions please send them to translate@scratch.mit.edu
 
 Many thanks,
 Scratch Team
+
+***
 
 ## General guidelines for translating Scratch
 
