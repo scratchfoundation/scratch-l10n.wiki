@@ -5,11 +5,11 @@ Very much a work in progress. Starting off with a few notes.
 Thanks for offering to volunteer!
 
 ### Join our translation platform 
-The Scratch program and website are translated using the [Transifex](https://www.transifex.com/llk/public/) service. It lets registered translators suggest and edit the translations. To translate part of Scratch interface or website, you have to sign up for a free Translator account at Transifex. Please see the Transifex [Getting Started Guide](https://docs.transifex.com/getting-started/translators/) for more details.
+The Scratch program and website are translated using the [Transifex](https://www.transifex.com/llk/public/) service. It lets registered translators suggest and edit the translations. To translate part of Scratch interface or website, you have to sign up for a free Translator account at Transifex. Please see the Transifex [Getting Started Guide](https://docs.transifex.com/getting-started-1/translators) for more details.
  
 Once signed up you can return to the [Scratch Editor project](https://www.transifex.com/llk/scratch-editor/), and click the "Help Translate..." button to join the Scratch Translators team on Transifex. Once you're on the team you'll be able to translate all the Scratch Projects including the Scratch Website, Legacy and Videos in addition to the Editor.
  
- You can find more information on this page:
+You can find more information on this page:
 http://en.scratch-wiki.info/wiki/How_to_Translate_Scratch
 
 ### Join our Slack Community
