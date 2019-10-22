@@ -1,25 +1,66 @@
 **DRAFT**
-Very much a work in progress. Starting off with a few notes.
+This is very much a work in progress. If you have any feedback or suggestions, send us an email: translate@scratch.mit.edu
 
 Scratchers from all over the world are able to create with Scratch thanks to the generous help of volunteers like you. Are you interested in helping bring Scratch to more languages?
 
-# How can you help?
-1. You can translate Scratch or review translations using Transifex. You can learn how to get started in the next section below. 
+# Some ways you can help
+1. Translate Scratch or review translations using Transifex. You can learn how to get started in the section below. 
 
-2. Join our Slack Community to connect with other translators and discuss translation efforts, ask questions, etc. (over 16 only).
+2. Join our Slack Community to connect with others translating Scratch.
 
-3. Spread the word! Recruit other people who might be able to volunteer their time or sponsor translate efforts. 
+3. Spread the word! Recruit other people who might be able to volunteer their time or sponsor translate efforts. This is critical if you're contributing to a language that doesn't seem to have many volunteers.
 
 # Getting Started
 Thanks for offering to volunteer!
 
 ### Join our translation platform 
-The Scratch program and website are translated using the [Transifex](https://www.transifex.com/llk/public/) service. It lets registered translators suggest and edit the translations. To translate part of Scratch interface or website, you have to sign up for a free Translator account at Transifex. Please see the Transifex [Getting Started Guide](https://docs.transifex.com/getting-started-1/translators) for more details.
- 
-Once signed up you can return to the [Scratch Editor project](https://www.transifex.com/llk/scratch-editor/), and click the "Help Translate..." button to join the Scratch Translators team on Transifex. Once you're on the team you'll be able to translate all the Scratch Projects including the Scratch Website, Legacy and Videos in addition to the Editor.
+We use [Transifex](https://www.transifex.com/llk/public/) to enable anyone to translate the Scratch editor and website.
+
+1. Sign up for Transifex: To contribute, you need to sign up for a free Translator account at Transifex. [This guide](http://bit.ly/TranslateScratchGuide) can help you get started. 
+
+2. Join the Scratch translation team: Once you create an account, Transifex will ask you to search for existing projects that you can join. We recommend navigating directly to the [Scratch Editor project](https://www.transifex.com/llk/scratch-editor/), where you can join by clicking on the "Help Translate..." button to join the Scratch Translators team on Transifex. 
+
+3. Pick a language to translate: After joining Scratch Translators, you'll be prompted to select a language to contribute to. If your language is not listed, choose the option to request a new language. 
+
+4. Once you're on the team you'll be able to translate all the Scratch Projects including the Scratch Website, Legacy and Videos in addition to the Editor. If you're unable to edit, try refreshing your page. 
+
+If you’re interested in translating offline, [this guide](https://docs.transifex.com/translation/offline) can help you out.
  
 You can find more information on this page:
 http://en.scratch-wiki.info/wiki/How_to_Translate_Scratch
+
+### What to Translate First
+
+We rank the importance of things to translate as follows: 
+* Double red arrow = this needs to be translated for your language to go up on the site
+* Single Orange Arrow = important stuff, but we'll still publish your language without it 
+* Green Dash = nice to have, but its OK if you don’t get to this. This includes resources like old Scratch conferences pages
+
+We recommend organizing your resource view by priority (descending). This will show you highest priority (double red arrow) resources first to translate. 
+
+The most important thing to translate is the Scratch Editor (including the blocks) - the editor-full resource in the Scratch Legacy Project. They need to be almost completely translated and reviewed before the Scratch Team will add the language to the languages menu.
+
+After the blocks and editor, it's important to make sure that the home page and general navigation of the website are also translated. These items have been marked as high priority within Transifex and have been reproduced below.
+
+When the required translations are mostly complete, contact the translation admin on the Scratch Team (translate@scratch.mit.edu) to start the process of adding the language to the menu.
+
+If it's helpful, these are the most critical parts of the site to translate: 
+* Navigation Bar
+* Footer
+* Home page  
+* Community Guidelines page 
+* Registration flow  
+* Email Verification  
+* Downloads page 
+* Contact Us page  
+* Explore page  
+* Search page 
+* Studios page 
+* Projects page 
+* Comments
+* User Profile page 
+* MyStuff page
+* Account Settings page
 
 ### Join our Slack Community
 We set up a [Scratch Translator Slack Community](https://join.slack.com/t/translatescratch/shared_invite/enQtNDI0MjY1Mzk4MjcyLTQ3ODczZDkyMzRhODNkN2JjN2QzNzJjY2NkYzYwOTY4YjY5MzNkMjY4YTVlNmY4OWYzNWZhNDE2ZWFiNTU5MDc) for translators. It allows volunteers to connect with each other and discuss translation challenges. 
