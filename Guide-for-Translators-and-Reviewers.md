@@ -16,13 +16,13 @@ Thanks for offering to volunteer!
 ### Join our translation platform 
 We use [Transifex](https://www.transifex.com/llk/public/) to enable anyone to translate the Scratch editor and website.
 
-1. Sign up for Transifex: To contribute, you need to sign up for a free Translator account at Transifex. [This guide](http://bit.ly/TranslateScratchGuide) can help you get started. 
+1. **Sign up for Transifex**: To contribute, you need to sign up for a free Translator account at Transifex. [This guide](http://bit.ly/TranslateScratchGuide) can help you get started. 
 
-2. Join the Scratch translation team: Once you create an account, Transifex will ask you to search for existing projects that you can join. We recommend navigating directly to the [Scratch Editor project](https://www.transifex.com/llk/scratch-editor/), where you can join by clicking on the "Help Translate..." button to join the Scratch Translators team on Transifex. 
+2. **Join the Scratch translation team**: Once you create an account, Transifex will ask you to search for existing projects that you can join. We recommend navigating directly to the [Scratch Editor project](https://www.transifex.com/llk/scratch-editor/), where you can join by clicking on the "Help Translate..." button to join the Scratch Translators team on Transifex. 
 
-3. Pick a language to translate: After joining Scratch Translators, you'll be prompted to select a language to contribute to. If your language is not listed, choose the option to request a new language. 
+3. **Pick a language to translate**: After joining Scratch Translators, you'll be prompted to select a language to contribute to. If your language is not listed, choose the option to request a new language. 
 
-4. Once you're on the team you'll be able to translate all the Scratch Projects including the Scratch Website, Legacy and Videos in addition to the Editor. If you're unable to edit, try refreshing your page. 
+4. **Explore**: Once you're on the team, you'll be able to translate all the Scratch Projects including the Scratch Website, Legacy and Videos in addition to the Editor. If you're unable to edit, try refreshing your page. 
 
 If you’re interested in translating offline, [this guide](https://docs.transifex.com/translation/offline) can help you out.
  
