@@ -24,7 +24,7 @@ Scratch Team
 
 ## General guidelines for translating Scratch
 
-* Keep it friendly: Scratch is primarily designed for young people and . Please avoid using technical jargon that may be unfamiliar to someone who doesn't already know programming.
+* Keep it friendly: Scratch is primarily designed for young people. Please avoid using technical jargon that may be unfamiliar to someone who doesn't already know programming. It can sometimes be helpful to use words that a young person might use. 
 
 ## Placeholders
 
