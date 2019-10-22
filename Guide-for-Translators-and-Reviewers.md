@@ -1,6 +1,16 @@
 **DRAFT**
 Very much a work in progress. Starting off with a few notes.
 
+Scratchers from all over the world are able to create with Scratch thanks to the generous help of volunteers like you. Are you interested in helping bring Scratch to more languages?
+
+#How can you help?
+
+1. You can translate Scratch or review translations using Transifex. You can learn how to get started in the next section below. 
+
+2. Join our Slack Community to connect with other translators and discuss translation efforts, ask questions, etc. (over 16 only).
+
+3. Spread the word! Recruit other people who might be able to volunteer their time or sponsor translate efforts. 
+
 # Getting Started
 Thanks for offering to volunteer!
 
