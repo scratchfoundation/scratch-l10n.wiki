@@ -15,7 +15,7 @@ We use the term localization to emphasize that impactful translation requires th
 
 Being clear about Scratch values and why we’re interested in translation helped us make a number of difficult decisions - from inception to supporting an increasingly global community. 
 
-For example, we were very clear that while we wanted to support many languages and local communities, we wanted to maintain one site and some sense of a global community. While we’ve supported localization of Scratch (primarily through translation), Scratchers should still feel like they’re part of a global community. 
+For example, we were very clear that while we wanted to support many languages and local communities, we wanted to maintain one site and a sense of a global community. While we’ve supported localization of Scratch (primarily through translation), Scratchers should still feel like they’re part of a global community. This informed design decisions around localizing Scratch. 
 
 ## 2. Work closely with early adopters who are interested in localizing your project
 
@@ -46,6 +46,11 @@ Finally, community driven efforts play a role that extends beyond Scratch - they
 Developing something that is used across the world will introduce you to unexpected challenges along the way - both technical (e.g. we needed to adapt Scratch blocks to accommodate words that were much longer than the originally allotted space which had been designed with English-length words in mind) and social (e.g. there were cases where we needed to navigate social tensions in certain communities involved in translating specific languages). 
 
 As we dealt with different challenges, we began to develop appropriate mechanisms. For example, in most cases we require that the person reviewing a Scratch translation be different from the person doing the actual translation. For large languages, this helps ensure consistency, quality, and alignment with Scratch values. 
+
+## 6. Playtest!
+
+Encourage your end users to try out your translations. In our case, we encouraged collaborators to keep young people in the loop. Is the translation intuitive and easy for them to use? Do they struggle with particular words? Does the translation encourage young people to imagine and bring their creations to life? We ask these questions as we have found that translation efforts that involve end users are often the most impactful.
+
 
 # Tools and Resources
 
