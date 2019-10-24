@@ -47,7 +47,7 @@ Developing something that is used across the world will introduce you to unexpec
 
 As we dealt with different challenges, we began to develop appropriate mechanisms. For example, in most cases we require that the person reviewing a Scratch translation be different from the person doing the actual translation. For large languages, this helps ensure consistency, quality, and alignment with Scratch values. 
 
-## 6. Playtest!
+### 6. Playtest!
 
 Encourage your end users to try out your translations. In our case, we encouraged collaborators to keep young people in the loop. Is the translation intuitive and easy for them to use? Do they struggle with particular words? Does the translation encourage young people to imagine and bring their creations to life? We ask these questions as we have found that translation efforts that involve end users are often the most impactful.
 
@@ -61,7 +61,7 @@ Platforms that we’ve used to host and coordinate translation. These work for c
 [Transifex](https://www.transifex.com/) (used since 2017)
 [Pootle](https://pootle.translatehouse.org/) (used 2010-2017)
 
-## Resources we've used that you might find helpful
+### Resources we've used that you might find helpful
 
 We created these resources to make it easier for collaborators from across the world to contribute to localization efforts. This includes resources to get-started with our online systems and tools (e.g. Transifex), guidance on what to focus on, and tips for handling common challenges. 
 
