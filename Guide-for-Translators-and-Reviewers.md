@@ -16,7 +16,7 @@ Thanks for offering to volunteer!
 ### Join our translation platform 
 We use [Transifex](https://www.transifex.com/llk/public/) to enable anyone to translate the Scratch editor and website.
 
-1. **Sign up for Transifex**: To contribute, you need to sign up for a free Translator account at Transifex. [This guide](http://bit.ly/TranslateScratchGuide) can help you get started. 
+1. **Sign up for Transifex**: To contribute, you need to sign up for a free Translator account at [Transifex](https://www.transifex.com/signup/). [This guide](http://bit.ly/TranslateScratchGuide) can help you get started. 
 
 2. **Join the Scratch translation team**: Once you create an account, Transifex will ask you to search for existing projects that you can join. We recommend navigating directly to the [Scratch Editor project](https://www.transifex.com/llk/scratch-editor/), where you can join by clicking on the "Help Translate..." button to join the Scratch Translators team on Transifex. 
 
