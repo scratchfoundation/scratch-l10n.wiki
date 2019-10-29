@@ -1,5 +1,5 @@
-**DRAFT**
-This is very much a work in progress. If you have any feedback or suggestions, send us an email: translate@scratch.mit.edu
+**Note**
+If you have any suggestions for this guide, send us an email: translate@scratch.mit.edu
 
 Scratchers from all over the world are able to create with Scratch thanks to the generous help of volunteers like you. Are you interested in helping bring Scratch to more languages?
 
