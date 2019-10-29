@@ -1,6 +1,6 @@
 # Localizing Scratch
 
-## [Translator Guide](https://github.com/LLK/scratch-l10n/wiki/Guide-for-Translators-and-Reviewers)
+## [Translator Guide](https://github.com/LLK/scratch-l10n/wiki/Guide-for-Scratch-Translators)
 Guide for translators and reviewers translating Scratch and related resources.
 
 ## [Developer Guide](https://github.com/LLK/scratch-l10n/wiki/Developer-Guide)
