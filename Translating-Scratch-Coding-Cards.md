@@ -20,20 +20,26 @@ Sometimes it's helpful to have more real-time discussions with other translators
 # Downloading the Coding Card Files
 You can choose which format you want to translate based on what software you have available. You only need to translate one of the formats, they are all identical. You may also need to add the fonts to your system. We use [Montserrat](https://fonts.google.com/specimen/Montserrat) and [Roboto](https://fonts.google.com/specimen/Roboto). They are both Open Fonts, and they can be downloaded from https://fonts.google.com
 ### InDesign
-We do not expect many people to have Adobe InDesign, so we provide other formats. However, InDesign is the tool used by the Scratch team and we provide the files for anyone that does have access to InDesign. All the cards are available on the Scratch [resources repository](https://github.com/LLK/scratch-resources/tree/master/resources/source/cards/) in the [InDesign-files](https://github.com/LLK/scratch-resources/tree/master/resources/source/cards/InDesign-files) folder. You can browse the files, but it it probably easier to download the zip file corresponding to a card deck than to download each of the files individually. You will need to fix links the first time you open the `.indd` file.
+We do not expect many people to have Adobe InDesign, so we provide other formats. However, InDesign is the tool used by the Scratch team and we provide the files for anyone that does have access to InDesign. All the cards are available on the Scratch [resources repository](https://github.com/LLK/scratch-resources/tree/master/resources/source/cards/) in the [InDesign-files](https://github.com/LLK/scratch-resources/tree/master/resources/source/cards/InDesign-files) folder. You can browse the files, but it is probably easier to download the zip file corresponding to a card deck than to download each of the files individually. You will need to fix links the first time you open the `.indd` file.
 * [01_AnimateName.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/01_AnimateName.zip)
-* [01_AnimateName.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/01_AnimateName.zip)
-* [01_AnimateName.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/01_AnimateName.zip)
-* [01_AnimateName.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/01_AnimateName.zip)
-* [01_AnimateName.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/01_AnimateName.zip)
+* [02_Character.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/02_Character.zip)
+* [03_Chase.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/03_Chase.zip)
+* [04_Music.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/04_Music.zip)
+* [05_Story.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/05_Story.zip)
+* [06_Pong.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/06_Pong.zip)
+* [07_Dance.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/07_Dance.zip)
+* [08_Jumping.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/08_Jumping.zip)
+* [09_Virtual-Pet.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/09_Virtual-Pet.zip)
+* [10_Catch.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/10_Catch.zip)
+* [11_VideoSensing.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/11_VideoSensing.zip)
 
 ### Slide Formats
-The cards are also available as [Google Slides](https://drive.google.com/drive/folders/1dlxzQzsWqEdQpA9r7m0PZr_KnY0jA4D6) and [PowerPoint slides](https://resources.scratch.mit.edu/?prefix=source/cards/Powerpoint-files/). These files are identical, so use whichever format is more convenient for you.
+The cards are also available as [Google Slides](https://drive.google.com/drive/folders/1dlxzQzsWqEdQpA9r7m0PZr_KnY0jA4D6) and [PowerPoint slides](https://github.com/LLK/scratch-resources/tree/master/resources/source/cards/Powerpoint-files). These files are identical, so use whichever format is more convenient for you.
 
 If you start with the Google Slides, make copies of the English source versions, then edit your copies with your translation. Make your versions viewable by anyone with the link, and then send the link in an email to translate@scratch.mit.edu when they are ready to be published.
 
 ### PDF
-If you can edit PDF directly (such as with Adobe Acrobat), you can also translate the PDF files directly. They are available on the [resources server](https://resources.scratch.mit.edu/?prefix=www/cards/en/). The current translations of the cards are also on the [resources server by language code](https://resources.scratch.mit.edu/?prefix=www/cards/).
+If you can edit PDF directly (such as with Adobe Acrobat), you can also translate the PDF files directly. They are available on the [resources repository](https://github.com/LLK/scratch-resources/tree/master/resources/www/cards/en). The current translations of the cards are also on the [resources server by language code](https://github.com/LLK/scratch-resources/tree/master/resources/www/cards).
 
 ## Priority
 Several of the activities are featured individually on the Ideas page. These are the ones that should be translated first. They include:
