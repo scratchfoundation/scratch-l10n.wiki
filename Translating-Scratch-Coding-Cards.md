@@ -20,7 +20,12 @@ Sometimes it's helpful to have more real-time discussions with other translators
 # Downloading the Coding Card Files
 You can choose which format you want to translate based on what software you have available. You only need to translate one of the formats, they are all identical. You may also need to add the fonts to your system. We use [Montserrat](https://fonts.google.com/specimen/Montserrat) and [Roboto](https://fonts.google.com/specimen/Roboto). They are both Open Fonts, and they can be downloaded from https://fonts.google.com
 ### InDesign
-We do not expect many people to have Adobe InDesign, so we provide other formats. However, InDesign is the tool used by the Scratch team and we provide the files for anyone that does have access to InDesign. All the cards are available on the Scratch [resources server](https://resources.scratch.mit.edu/?prefix=source/cards/InDesign-files/) in the [InDesign-files](https://resources.scratch.mit.edu/?prefix=source/cards/InDesign-files/) folder. You can browse the files, but it it probably easier to download the zip file corresponding to a card deck that to download each of the files individually. You will need to fix links the first time you open the `.indd` file.
+We do not expect many people to have Adobe InDesign, so we provide other formats. However, InDesign is the tool used by the Scratch team and we provide the files for anyone that does have access to InDesign. All the cards are available on the Scratch [resources repository](https://github.com/LLK/scratch-resources/tree/master/resources/source/cards/) in the [InDesign-files](https://github.com/LLK/scratch-resources/tree/master/resources/source/cards/InDesign-files) folder. You can browse the files, but it it probably easier to download the zip file corresponding to a card deck than to download each of the files individually. You will need to fix links the first time you open the `.indd` file.
+* [01_AnimateName.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/01_AnimateName.zip)
+* [01_AnimateName.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/01_AnimateName.zip)
+* [01_AnimateName.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/01_AnimateName.zip)
+* [01_AnimateName.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/01_AnimateName.zip)
+* [01_AnimateName.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/01_AnimateName.zip)
 
 ### Slide Formats
 The cards are also available as [Google Slides](https://drive.google.com/drive/folders/1dlxzQzsWqEdQpA9r7m0PZr_KnY0jA4D6) and [PowerPoint slides](https://resources.scratch.mit.edu/?prefix=source/cards/Powerpoint-files/). These files are identical, so use whichever format is more convenient for you.
