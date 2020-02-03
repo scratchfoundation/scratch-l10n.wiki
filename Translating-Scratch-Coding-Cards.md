@@ -53,7 +53,7 @@ Several of the activities are featured individually on the Ideas page. These are
 * Pong Game (coming soon)
 
 ## Coding Card Projects
-To make it easier to translate the blocks you can [download](https://drive.google.com/open?id=16RtjMZrLNfncKPC8WWfnhmDskApy2Dst) a zip file of the projects used in the Coding Cards. Please do not share these on the Scratch site, they are not designed to be remixed. Open a project in the Editor with the language set to your language and the blocks will be translated to that language. You should still check the stacks for say or think blocks and translate the text.
+To make it easier to translate the blocks you can [download](https://drive.google.com/open?id=1aLi9ULzxIujmzgpQdFnNXNfACO7DsVbR) a zip file of the projects used in the Coding Cards. Please do not share these on the Scratch site, they are not designed to be remixed. Open a project in the Editor with the language set to your language and the blocks will be translated to that language. You should still check the stacks for say or think blocks and translate the text.
  
 ## Getting your translation published on the Scratch Website
 Send an email to translate@scratch.mit.edu with attached PDF files, or a link to a shared folder that contains the translated files. This will get it into the tracking system to get added to the site. 
