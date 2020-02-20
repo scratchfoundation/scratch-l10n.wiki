@@ -6,7 +6,7 @@ Scratchers from all over the world are able to create with Scratch thanks to the
 # Some ways you can help
 1. Translate Scratch or review translations using Transifex. You can learn how to get started in the section below. 
 
-2. Join our [Slack Community](https://join.slack.com/t/translatescratch/shared_invite/enQtNDI0MjY1Mzk4MjcyLTQ3ODczZDkyMzRhODNkN2JjN2QzNzJjY2NkYzYwOTY4YjY5MzNkMjY4YTVlNmY4OWYzNWZhNDE2ZWFiNTU5MDc) to connect with others translating Scratch.
+2. Join our [Slack Community](https://join.slack.com/t/translatescratch/shared_invite/enQtNDI0MjY1Mzk4MjcyLTk0MGY0ZjFhNWQ1ZTk5Njc2OWU1NWZiYzIxNWRkMGIzMGI2YmE3MmM0ODUyMTA2ZmMxMTExYmIxNzBkMjJiZWQ) to connect with others translating Scratch.
 
 3. Spread the word! Recruit other people who might be able to volunteer their time or sponsor translate efforts. This is critical if you're contributing to a language that doesn't seem to have many volunteers.
 
@@ -63,7 +63,7 @@ If it's helpful, these are the most critical parts of the site to translate:
 * Account Settings page
 
 ### Join our Slack Community
-We set up a [Scratch Translator Slack Community](https://join.slack.com/t/translatescratch/shared_invite/enQtNDI0MjY1Mzk4MjcyLTQ3ODczZDkyMzRhODNkN2JjN2QzNzJjY2NkYzYwOTY4YjY5MzNkMjY4YTVlNmY4OWYzNWZhNDE2ZWFiNTU5MDc) for translators. It allows volunteers to connect with each other and discuss translation challenges. 
+We set up a [Scratch Translator Slack Community](https://join.slack.com/t/translatescratch/shared_invite/enQtNDI0MjY1Mzk4MjcyLTk0MGY0ZjFhNWQ1ZTk5Njc2OWU1NWZiYzIxNWRkMGIzMGI2YmE3MmM0ODUyMTA2ZmMxMTExYmIxNzBkMjJiZWQ) for translators. It allows volunteers to connect with each other and discuss translation challenges. 
 
 If you have further questions please send them to translate@scratch.mit.edu
 
