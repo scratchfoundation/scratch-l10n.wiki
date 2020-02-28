@@ -25,42 +25,17 @@ We use [Transifex](https://www.transifex.com/llk/public/) to enable anyone to tr
 4. **Explore**: Once you're on the team, you'll be able to translate all the Scratch Projects including the Scratch Website, Legacy and Videos in addition to the Editor. If you're unable to edit, try refreshing your page. 
 
 If you’re interested in translating offline, [this guide](https://docs.transifex.com/translation/offline) can help you out.
- 
-You can find more information on this page:
-http://en.scratch-wiki.info/wiki/How_to_Translate_Scratch
 
 ### What to Translate First
 
 We rank the importance of things to translate as follows: 
-* Double red arrow = this needs to be translated for your language to go up on the site
-* Single Orange Arrow = important stuff, but we'll still publish your language without it 
-* Green Dash = nice to have, but its OK if you don’t get to this. This includes resources like old Scratch conferences pages
+* ![Screen Shot 2020-02-28 at 2 41 22 PM](https://user-images.githubusercontent.com/399209/75582161-fb5bfe80-5a38-11ea-93db-20cc1b05324d.png)Double red arrow = this needs to be translated for your language to go up on the site
+* ![Screen Shot 2020-02-28 at 2 41 27 PM](https://user-images.githubusercontent.com/399209/75582168-feef8580-5a38-11ea-891d-f738c65b6aa1.png)Single Orange Arrow = important stuff, but we'll still publish your language without it 
+* ![Screen Shot 2020-02-28 at 2 41 41 PM](https://user-images.githubusercontent.com/399209/75582186-0878ed80-5a39-11ea-8a1b-924fb9dd67f1.png)Green Dash = nice to have, but its OK if you don’t get to this. This includes resources like old Scratch conferences pages
 
 We recommend organizing your resource view by priority (descending). This will show you highest priority (double red arrow) resources first to translate. 
 
-The most important thing to translate is the Scratch Editor (including the blocks) - the editor-full resource in the Scratch Legacy Project. They need to be almost completely translated and reviewed before the Scratch Team will add the language to the languages menu.
-
-After the blocks and editor, it's important to make sure that the home page and general navigation of the website are also translated. These items have been marked as high priority within Transifex and have been reproduced below.
-
-When the required translations are mostly complete, contact the translation admin on the Scratch Team (translate@scratch.mit.edu) to start the process of adding the language to the menu.
-
-If it's helpful, these are the most critical parts of the site to translate: 
-* Navigation Bar
-* Footer
-* Home page  
-* Community Guidelines page 
-* Registration flow  
-* Email Verification  
-* Downloads page 
-* Contact Us page  
-* Explore page  
-* Search page 
-* Studios page 
-* Projects page 
-* Comments
-* User Profile page 
-* MyStuff page
-* Account Settings page
+If your language is not already supported by Scratch, check the [minimum requirements for a new language](https://github.com/LLK/scratch-l10n/wiki/Scratch-Projects-on-Transifex#required-scratch-projects-on-transifex) to see all the parts that must be translated before a language gets added to the Scratch site. When the required translations are complete, contact the translation admin on the Scratch Team (translate@scratch.mit.edu) to start the process of adding the language to the menu.
 
 ### Join our Slack Community
 We set up a [Scratch Translator Slack Community](https://join.slack.com/t/translatescratch/shared_invite/enQtNDI0MjY1Mzk4MjcyLTk0MGY0ZjFhNWQ1ZTk5Njc2OWU1NWZiYzIxNWRkMGIzMGI2YmE3MmM0ODUyMTA2ZmMxMTExYmIxNzBkMjJiZWQ) for translators. It allows volunteers to connect with each other and discuss translation challenges. 
