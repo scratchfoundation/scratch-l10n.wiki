@@ -60,8 +60,8 @@ Send an email to translate@scratch.mit.edu with attached PDF files, or a link to
 You can also post a response to your original discussion with a link if you want to make the translations available to others before they get added to the site.
   
 # Translating Tips
-[We will be adding tips and FAQ here.]
 * Translate phrases in the "say" or "think" bubbles
+* Zoom in on the blocks using the magnifying glass icon in Scratch to get higher resolution images
 * Some people have found it easier to generate images of block stacks using the discussion blocks plugin https://scratchblocks.github.io/
 
 
