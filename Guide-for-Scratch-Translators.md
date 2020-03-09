@@ -10,6 +10,8 @@ Scratchers from all over the world are able to create with Scratch thanks to the
 
 3. Spread the word! Recruit other people who might be able to volunteer their time or sponsor translate efforts. This is critical if you're contributing to a language that doesn't seem to have many volunteers.
 
+4. [Translate the Scratch Coding Cards](https://github.com/LLK/scratch-l10n/wiki/Translating-Scratch-Coding-Cards). The coding card decks from the Ideas page are available in several different formats for translation.
+
 # Getting Started
 Thanks for offering to volunteer!
 
