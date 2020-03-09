@@ -52,10 +52,19 @@ Scratch Team
 * Keep it friendly: Scratch is primarily designed for young people. Please avoid using technical jargon that may be unfamiliar to someone who doesn't already know programming. It can sometimes be helpful to use words that a young person might use. 
 
 ## Placeholders
+There are several different styles of placeholders depending on the Scratch Project.
+
+* **%1** - blocks: the number of placeholders must match. They can be reordered. For example, the translation of 'change %1 by %2' can have the %2 first if that makes more sense for translation.
+* **{name}** - various: the text inside the braces must **not** be translated. These placeholders can be moved around as necessary. The placeholders in the translation must match the original, none missing or extra.
+* **[NAME]** - extensions: The text inside the brackets must **not** be translated. The placeholder can be moved around as necessary. The placeholders in the translation must match the original, none missing or extra.
+* **%s**, **%n** - legacy: these are placeholders for strings and numbers. Unfortunately these placeholders do not identify which item they refer to, so they cannot be repositioned in the string. 
 
 ## Instructions for Reviewers
 
-In addition to correctness of the translation, there are a number of other things reviewers should be noticing.
-* If there are placeholders ('%1', '{name}', '[VALUE]') in the original text:
-  * Are there the same placeholders in the translation. The place holders can be reordered, but if there are two placeholders in the original string there must be exactly two placeholders in the translation
-  * Do the placeholders exactly match in the translation. The text in a placeholder must not be translated as it corresponds to a value in the code. For example, in 'Thanks to {name} for the original project', '{name}' should not be translated. 
+Reviewers should be looking for:
+* Appropriate translation: does it have the correct meaning, and is it appropriate for young people (e.g. a 12 year old), please avoid very technical jargon
+* Spelling mistakes and inconsistent capitalization or punctuation.
+* Placeholders are not translated: in a message like 'See the {helpLink} for more information.' the part inside '{...}' should not be translated. See [above](#placeholders) for details on the different types of Placeholders.
+​
+
+Don't review your own translations. If you make corrections to a translation mark it reviewed, but if you translate an untranslated string, leave it unreviewed for one of the other reviewers to check.
