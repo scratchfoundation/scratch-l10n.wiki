@@ -24,6 +24,7 @@ In general Scratch tries to avoid regional variations of languages. For example,
 Use npm to run the script that pulls any new translations based on the languages in `supported-locales.js`.
 ```
 > npm run pull:editor
+> npm run pull:www
 ```
 
 Test the translations
