@@ -6,7 +6,7 @@ _Note: always use the name of the language **as written in the language itself, 
 2. Add an entry to the `rtlLocales` if the language is right-to-left.
 
 ## Add locale data for the language
-`react-intl` requires the predefined `locale-data` for any language being used. It defines the defaults for things like dates, numbers, etc. `react-intl` already defines locale-data for many of the world's languages. You can see the full list at https://unpkg.com/react-intl/locale-data/ Note that it is by language code, the locale data files usually include regional variations as well.
+`react-intl` requires the predefined `locale-data` for any language being used. It defines the defaults for things like dates, numbers, etc. `react-intl` already defines locale-data for many of the world's languages. You can see the full list at https://unpkg.com/browse/react-intl@2.8.0/locale-data/ Note that it is by language code, the locale data files usually include regional variations as well. Also, locale-data was removed from react-intl in version 3, so we will need to refactor when we want to update.
 
 1. If the language is in `react-intl/locale-data`
     * add an import for the language to `src/index.js`
