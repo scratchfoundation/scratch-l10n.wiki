@@ -2,6 +2,7 @@
 * [Translator Guide](https://github.com/LLK/scratch-l10n/wiki/Guide-for-Scratch-Translators)
   * [Getting Started](https://github.com/LLK/scratch-l10n/wiki/Guide-for-Scratch-Translators#getting-started)
   * [Signing up for Transifex](http://bit.ly/TranslateScratchGuide)
+  * [Translator Communication](https://github.com/LLK/scratch-l10n/wiki/Translator-communication)
   * [Scratch Projects on Transifex](https://github.com/LLK/scratch-l10n/wiki/Scratch-Projects-on-Transifex)
   * [Translating Scratch Coding Cards](https://github.com/LLK/scratch-l10n/wiki/Translating-Scratch-Coding-Cards)
 * [Developer Guide](https://github.com/LLK/scratch-l10n/wiki/Developer-Guide)
