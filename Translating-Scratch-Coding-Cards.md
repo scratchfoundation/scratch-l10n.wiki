@@ -19,6 +19,8 @@ Sometimes it's helpful to have more real-time discussions with other translators
 
 # Downloading the Coding Card Files
 You can choose which format you want to translate based on what software you have available. You only need to translate one of the formats, they are all identical. You may also need to add the fonts to your system. We use [Montserrat](https://fonts.google.com/specimen/Montserrat) and [Roboto](https://fonts.google.com/specimen/Roboto). They are both Open Fonts, and they can be downloaded from https://fonts.google.com
+
+_Note: the files for translation have a few changes from the original English to make it easier to translate. We switched the fonts we used because Burbank, the original font, required you to pay for a license. We also took out rounded corners on images to make them easier to replace._
 ### InDesign
 We do not expect many people to have Adobe InDesign, so we provide other formats. However, InDesign is the tool used by the Scratch team and we provide the files for anyone that does have access to InDesign. All the cards are available on the Scratch [resources repository](https://github.com/LLK/scratch-resources/tree/master/resources/source/cards/) in the [InDesign-files](https://github.com/LLK/scratch-resources/tree/master/resources/source/cards/InDesign-files) folder. You can browse the files, but it is probably easier to download the zip file corresponding to a card deck than to download each of the files individually. You will need to fix links the first time you open the `.indd` file.
 * [01_AnimateName.zip](https://resources.scratch.mit.edu/source/cards/InDesign-files/01_AnimateName.zip)
