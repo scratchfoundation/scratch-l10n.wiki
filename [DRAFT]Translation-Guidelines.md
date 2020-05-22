@@ -1,0 +1,36 @@
+You should already be familiar with the general [Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/Guide-for-Scratch-Translators). 
+## Recommended Transifex Notification Settings
+To set your notification settings, click your profile button in the top right, then Notifications &rarr; Notification Settings &rarr; Meassages/Project & Language Activity. To make sure you're aware when there is new material, or issues to resolve you should check off the following notifications at a minimum:
+
+Messages:
+- When an announcement is posted.
+- When you received a new message.
+- When an issue is opened, resolved, or reopened, or you're mentioned in a comment.
+
+Project & Language Activity:
+- When a resource file is updated or autofetch for a resource failed.
+- When resources are added or removed from projects
+- When new content is detected for a live project
+
+If your language is not using Slack or some other communication tool outside Transifex, you should also check off _**When a discussion is posted.**_ in the Messages category.
+
+## Tips for Translating
+
+* Do not translate **Scratch**, **Scratch Day**, or **ScratchJr**. They are trademarks and need to be in English. In cases where the language doesn't use a latin character set it is ok to add a phonetic spelling in parens "(...)" in your language after "Scratch", but only in a context where adding to the length of the text will not cause problems.
+* The most difficult part of translating Scratch is that it is done mostly out of context. The shorter the text, the harder it is. A single word in English like _Copy_, may be a noun or a verb. Sometimes you can guess at the context based on adjacent text in the same file.
+  * Look below the untranslated string. There may be Developer Notes or additional context in light grey that can be helpful in translating. (insert image once it's uploaded)
+  * Click the Context tab below the translation. The 'Key' can be helpful in determining where the string appears. For example, `gui.menuBar.file` gives the hint that it's part of the menuBar in the Editor. `CONTROL_FOREVER` suggests that it is a block in the Control Category.
+  * Website context: most of the Scratch Website resources are named for the page they are on, and you can use the name as the URL, for example, about_l10njson corresponds to the About page, and you can get there with https://scratch.mit.edu/about The most important exceptions:
+    * preview_l10njson: this is actually the project page, you can view any project to see these strings in context
+    * general_l10njson: these are the strings that appear on multiple pages. Check the Context, the key will sometimes give a hint, such as `registration\.createUsername` to indicate that it's part of registering for an account
+    * splash_l10njson: the home page https://scratch.mit.edu/
+    * guidelines_l10njson: https://scratch.mit.edu/community_guidelines/
+    * teacherregistration_l10njson: https://scratch.mit.edu/educators/register
+    * educator-landing-l10njson: https://scratch.mit.edu/educators
+  * Ask for help! Using the comment tab below the translation, you can create an issue to ask for clarification. Scratch Team members may also respond by adding details to the context.
+* Try to stay consistent across the site. If a particular translation is used in once place, try to use the same translation everywhere. The glossary can help with this. For example, in Dutch the _Report_ button could have been translated as either _Rapporteren_ or _Melden_. _Melden_ is the actual translation, so it should be used whenever the English uses _Report_.
+* Stay close to the intent of the original text. For example, if the text uses the word _people_, please translate it as people even if you think _scratcher_ or _student_ might actually be better.
+* But also make sure the translation is readable in the target language. You may need to change the order of the words to make it more readable. Text like _What's Happening?_ or _chat room_ may sound awkward if translated literally. In which case, please use the words that would be more commonly used in the target language.  
+* Be very careful of punctuation and spacing, especially surrounding links.
+* Sometimes you will see a string like `chat room,chat room project,chat project,cloud chat,cloud chat room`. Don't be tempted to add spaces after the commas. These strings are likely to be in a place where it will either look bad, or possibly break the code.
+If you add comments or issues, please do so in English as Scratch Team does not have people that understand all our languages. The exception is when @mentioning someone else on your language's translation team - in that case, it's ok to write in your own language, if that's easier.
