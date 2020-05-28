@@ -22,3 +22,11 @@ There are currently two categories: **General** and **Technical Help**. These ar
   * Scratch Extensions
 
 Translations must be unique among categories and folders. That is, we will get an error when we try to upload your translations to the knowledge base if you use identical translations for different folders, such as using the same translation for  "FAQ" and "General Questions". 
+
+### Update Schedule
+The help articles are updated automatically on a daily basis. In general any changes you make to the content of an article should be visible the next day. If a problem in a particular translation causes errors, none of the translations will update. Generally someone on the Scratch Team will be aware of errors, and will work with translators to make corrections as quickly as possible. If a change has still not been published after a week, please send a message to translate@scratch.mit.edu, or post in the #general channel on the Scratch translation Slack.
+## primary.yml
+<img src="https://github.com/LLK/scratch-l10n/blob/master/images/contact-us-form.png" align="right" style="padding-left: 20px" width="300"/> The Scratch Help project also contains a resource called `primary.yml`. It defines the text labels and dropdown choices on the contact us form. There may be two copies of a label. If you look at the context, the key will end `.customer_label` for the version that is visible in the form. The one that has the key ending in `.label` is only used internally in the backend. It is fine to copy the English for the internal version as anyone working on the Scratch Team will understand English.
+
+### Updates
+The translations for form fields are not able to be automatically updated. When the primary.yml file for a language is fully translated and reviewed for the first time, please send an email to translate@scratch.mit.edu so that we can get the file uploaded to Freshdesk. In general we don't expect there to be many changes to the form. If you make corrections to form translations, again please let the Scratch Team know by sending a message to translate@scratch.mit.edy.
