@@ -1,18 +1,23 @@
 You should already be familiar with the general [Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/Guide-for-Scratch-Translators). 
 ## Recommended Transifex Notification Settings
-To set your notification settings, click your profile button in the top right, then Notifications &rarr; Notification Settings &rarr; Meassages/Project & Language Activity. To make sure you're aware when there is new material, or issues to resolve you should check off the following notifications at a minimum:
 
-Messages:
-- When an announcement is posted.
-- When you received a new message.
-- When an issue is opened, resolved, or reopened, or you're mentioned in a comment.
+To make sure you're aware when there is new material, or new issues to resolve, you should configure Transifex to send you notifications.
 
-Project & Language Activity:
-- When a resource file is updated or autofetch for a resource failed.
-- When resources are added or removed from projects
-- When new content is detected for a live project
+To set your notification settings:
+1. click your profile button in the top right
+2. click Notifications &rarr; Notification Settings &rarr; Meassages/Project & Language Activity
 
-If your language is not using Slack or some other communication tool outside Transifex, you should also check off _**When a discussion is posted.**_ in the Messages category.
+Minimum recommended notifications:
+* Messages:
+    - When an announcement is posted.
+    - When you received a new message.
+    - When an issue is opened, resolved, or reopened, or you're mentioned in a comment.
+* Project & Language Activity:
+    - When a resource file is updated or autofetch for a resource failed.
+    - When resources are added or removed from projects
+    - When new content is detected for a live project
+
+If the translators for your language are not already using a tool (such as Slack) to communicate with each other, you should also select _**When a discussion is posted**_ in the Messages category.
 
 ## Tips for Translating
 
