@@ -40,3 +40,14 @@ If the translators for your language are not already using a tool (such as Slack
 * Be very careful of punctuation and spacing, especially surrounding links.
 * Sometimes you will see a string like `chat room,chat room project,chat project,cloud chat,cloud chat room`. Don't be tempted to add spaces after the commas. These strings are likely to be in a place where it will either look bad, or possibly break the code.
 * If you add comments or issues, please do so in English as Scratch Team does not have people that understand all our languages. The exception is when @mentioning someone else on your language's translation team - in that case, it's ok to write in your own language, if that's easier.
+
+## Project Specific Guidelines
+### Scratch Editor
+**legacy** tag: Scratch 3 is compatible with all previous versions of Scratch. There are certain blocks that were implemented in earlier versions that are not in Scratch 3. These blocks are tagged **legacy**. They are low priority and if you do not wish to translate them, simply copy the English original string to the translation for review.
+### Scratch Website (Legacy)
+This is the old implementation of the scratch website. It is still used for some areas of the site, for example, user profiles, and studios. The resources that were for Scratch 2.0 are marked OBSOLETE and do not need to be translated at all. The other resources _web_ and _web-js_ are a mixture of needed and obsolete strings. We use tags to help you find the ones that should still be translated:
+* **needed** tag: this tag is on all strings that are known to be used on the site
+* **profile** tag: strings on a user's profile page
+* **mystuff** tag: strings on a user's mystuff page
+* **studio** tag: strings used on studio pages
+* **classroom** tag: strings used on classroom pages for educator accounts. You would need to request an educator account and create a classroom to see these strings in use.
