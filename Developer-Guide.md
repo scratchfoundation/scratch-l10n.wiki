@@ -65,3 +65,23 @@ type = CHROME
 2. Run `tx pull -a -s` to pull down all translations and the source file. [Note: this will also update other resources that have new translations. If you only want to update the new resource add `-r 'experimental-scratch.pen'` (i.e. the resource slug) to the command]
 3. Add the new component to the list of components in `build-data.js` The script assumes that the name of the component is the name of the folder that contains the translations. 
 
+## Cron Jobs
+There are two jobs that run on a schedule to sync translations. You can see the current status by viewing the [scratch-l10n pipelines on circleci.com](https://app.circleci.com/pipelines/github/LLK/scratch-l10n).
+
+### Weekly Editor and Website update
+CircleCI runs a weekly workflow called **weekly-tx-pull**. It pulls updates translations for the editor (scratch-gui) and the website (www), commits those updates and publishes an l10n update on npmjs.
+
+If the job fails:
+1. Click the **Visit Job** button to view the failing workflow on circleCI.
+2. Why did the job fail?
+    * Invalid json file, or Test failure due to translation problem: work with ChrisG to fix the problem in transifex and notify translator
+    * Transient network problem: e.g. bad gateway err 502. Rerunning the job will probably correct the issue. If not, work with ChrisG to figure out configuration problem.
+
+### Daily Help update
+CircleCI runs a daily workflow called **daily-help-update**. It pulls translated Help Articles from Transifex and publishes them on Freshdesk. Nothing is saved in l10n.
+
+If the job fails:
+1. Click the **Visit Job** button to view the failing workflow on circleCI.
+2. Why did the job fail?
+    * Invalid json file, or Test failure due to translation problem: work with ChrisG to fix the problem in transifex and notify translator
+    * Transient network problem: e.g. bad gateway err 502. This can be ignored unless it has happened for two days in a row.
