@@ -24,3 +24,6 @@ Scratchers from all over the world are able to create with Scratch thanks to the
 Again – we could not be more appreciative of the work that the translators and reviewers do. Scratch would not be the growing community of creation that it is without their hard work to make it more accessible across the globe. Thank you for continuing to put your time and energy into helping translate our site!
 
 If you have any questions at all, please feel free to [email us](translate@scratch.mit.edu)! Or, if you want to, drop us a note on Transifex too!
+
+Many thanks,
+Scratch Team
