@@ -13,7 +13,7 @@ We use Transifex to enable anyone to translate the Scratch editor and website.
 4. **Explore**: Once you're on the team, you'll be able to translate all the Scratch Projects including the Scratch Website, Legacy and Videos. If you're unable to edit, try refreshing your page.
 
 # What to Translate First
-To get a language onto Scratch, we require the following projects to be translated in order to meet the minimum requirements: 
+To get a language onto Scratch, we require the following projects to be translated in order to meet the [minimum requirements](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Scratch-Projects-on-Transifex#required-scratch-projects-on-transifex): 
 
 * **[Scratch Editor](https://www.transifex.com/llk/scratch-editor/dashboard/)** - It's tied to the strings associated with the Scratch 3.0 editor. The main resources are the blocks themselves, and then all of the strings associated with the user interface.
 
