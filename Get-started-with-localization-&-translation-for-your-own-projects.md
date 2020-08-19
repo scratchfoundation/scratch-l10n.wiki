@@ -1,6 +1,3 @@
-**DRAFT**
-This is a work in progress. If you have any feedback or suggestions (e.g. things you'd like to see or more detail on) send us an email: yusufa@media.mit.edu
-
 # Overview
 
 People often approach us for advice on how they might approach translating / localizing their work (software, resources, etc.). 
