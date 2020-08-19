@@ -1,4 +1,4 @@
-Keep it friendly: Scratch is primarily designed for young people. Please avoid using technical jargon that may be unfamiliar to someone who doesn't already know programming. It can sometimes be helpful to use words that a young person might use. 
+**Keep it friendly and simple**: Scratch is primarily designed for young people. Please avoid using technical jargon that may be unfamiliar to someone who doesn't already know programming. It can sometimes be helpful to use words that a young person might use. 
 
 ## Prioritizing Resources
 We rank the importance of things to translate as follows: 
