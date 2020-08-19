@@ -17,3 +17,10 @@ Scratchers from all over the world are able to create with Scratch thanks to the
 2. [Scratch Projects on Transifex](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Scratch-Projects-on-Transifex)
 3. [General Guidelines for Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-General-Guidelines-for-Translating-Scratch)
 4. [Instructions for Reviewers](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Instructions-for-Reviewers)
+
+
+***
+
+Again – we could not be more appreciative of the work that the translators and reviewers do. Scratch would not be the growing community of creation that it is without their hard work to make it more accessible across the globe. Thank you for continuing to put your time and energy into helping translate our site!
+
+If you have any questions at all, please feel free to [email us](translate@scratch.mit.edu)! Or, if you want to, drop us a note on Transifex too!
