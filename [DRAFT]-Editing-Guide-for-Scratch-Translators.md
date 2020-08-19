@@ -4,7 +4,7 @@ If you have any suggestions for this guide, send us an email: translate@scratch.
 Scratchers from all over the world are able to create with Scratch thanks to the generous help of volunteers like you. Are you interested in helping bring Scratch to more languages?
 
 # Some ways you can help
-* Translate Scratch or review translations using Transifex. You can learn how to get started in the section below. 
+* Translate Scratch or review translations using Transifex. You can learn how to get started in the [next section](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Getting-Started). 
 
 * Join our [Slack Community](https://join.slack.com/t/translatescratch/shared_invite/enQtNDI0MjY1Mzk4MjcyLTk0MGY0ZjFhNWQ1ZTk5Njc2OWU1NWZiYzIxNWRkMGIzMGI2YmE3MmM0ODUyMTA2ZmMxMTExYmIxNzBkMjJiZWQ) to connect with others translating Scratch.
 
@@ -13,7 +13,7 @@ Scratchers from all over the world are able to create with Scratch thanks to the
 * [Translate the Scratch Coding Cards](https://github.com/LLK/scratch-l10n/wiki/Translating-Scratch-Coding-Cards). The coding card decks from the Ideas page are available in several different formats for translation.
 
 # Contents
-1. Getting Started with Translating
-2. Scratch Projects in Transifex
-3. General Guidelines for Translators
-4. Instructions for Reviewers
+1. [Getting Started](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Getting-Started)
+2. [Scratch Projects on Transifex](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Scratch-Projects-on-Transifex)
+3. [General Guidelines for Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-General-Guidelines-for-Translating-Scratch)
+4. [Instructions for Reviewers](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Instructions-for-Reviewers)
