@@ -25,5 +25,7 @@ Again – we could not be more appreciative of the work that the translators and
 
 If you have any questions at all, please feel free to [email us](translate@scratch.mit.edu)! Or, if you want to, drop us a note on Transifex too!
 
+
 Many thanks,
+
 Scratch Team
