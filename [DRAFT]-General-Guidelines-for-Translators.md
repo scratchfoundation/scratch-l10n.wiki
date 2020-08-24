@@ -28,5 +28,5 @@ There are several different styles of placeholders depending on the Scratch Proj
 ***
 
 ### Other Sections:
-* [Getting Started](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Getting-Started)
 * [Editing Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Editing-Guide-for-Scratch-Translators)
+* [Getting Started](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Getting-Started)
