@@ -1,3 +1,8 @@
+* **Next Page:** [Instructions for Reviewers](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Instructions-for-Reviewers)
+* **Previous Page:** [Scratch Projects on Transifex](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Scratch-Projects-on-Transifex)
+
+***
+
 **Keep it friendly and simple**: Scratch is primarily designed for young people. Please avoid using technical jargon that may be unfamiliar to someone who doesn't already know programming. It can sometimes be helpful to use words that a young person might use. 
 
 ## Prioritizing Resources
@@ -19,3 +24,9 @@ There are several different styles of placeholders depending on the Scratch Proj
 * **{name}** - various: the text inside the braces must **not** be translated. These placeholders can be moved around as necessary. The placeholders in the translation must match the original, none missing or extra.
 * **[NAME]** - extensions: The text inside the brackets must **not** be translated. The placeholder can be moved around as necessary. The placeholders in the translation must match the original, none missing or extra.
 * **%s**, **%n** - legacy: these are placeholders for strings and numbers. Unfortunately these placeholders do not identify which item they refer to, so they cannot be repositioned in the string. 
+
+***
+
+### Other Sections:
+* [Getting Started](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Getting-Started)
+* [Editing Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Editing-Guide-for-Scratch-Translators)
