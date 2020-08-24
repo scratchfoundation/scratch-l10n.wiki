@@ -3,7 +3,6 @@
 
 ***
 
-
 # Required Scratch Projects on Transifex
 The Scratch system gets split into several different Transifex projects based on the type of thing being translated. (Transifex calls a set of related resources a project, so we'll use that term.) Once you become a member of the Scratch Translators Team on transifex you will have access to all the Scratch projects. The following two projects are required for a new language to be published on the site.
 
