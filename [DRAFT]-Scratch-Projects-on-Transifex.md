@@ -32,3 +32,15 @@ The Scratch app for Android and ChromeOS is mostly a wrapper around the Scratch 
 
 ## [Scratch Coding Resources](https://www.transifex.com/llk/scratch-resources/dashboard/)
 Many of the Scratch Coding tutorials include additional dialog, for example, "Welcome to Magic School". In order to generate images for different languages we need the dialog to be translated in addition to the blocks. These are not required for a language to be published, but they are very helpful for creating translated versions of tutorials and other resources. There are also instructions for [translating the Coding Cards](https://github.com/LLK/scratch-l10n/wiki/Translating-Scratch-Coding-Cards). While they are not in a format that can be uploaded to Transifex, we will announce any changes or new resources in this project. 
+
+***
+
+### Next Page: [General Guidelines for Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-General-Guidelines-for-Translators)
+### Previous Page: [Getting Started](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Getting-Started)
+
+***
+
+### Other Sections:
+* [Editing Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Editing-Guide-for-Scratch-Translators)
+* [Instructions for Reviewers](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Instructions-for-Reviewers)
+
