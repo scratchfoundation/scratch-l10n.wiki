@@ -1,3 +1,8 @@
+* **Next Page:** [Scratch Projects on Transifex](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Scratch-Projects-on-Transifex)
+* **Previous Page:** [Editing Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Editing-Guide-for-Scratch-Translators)
+
+***
+
 Thanks for offering to volunteer!
 
 # Join our translation platform
@@ -24,11 +29,6 @@ In addition to the projects above, we recommend translating the Scratch Legacy p
 * **[Scratch Legacy Website](https://www.transifex.com/llk/scratch-legacy/dashboard/)** - Contains all the files we use for the existing/legacy website and Scratch 2.0 editor. Translate the web resources that are related to profiles and studios/galleries: [web-js](https://www.transifex.com/llk/scratch-legacy/web-js/) and [web](https://www.transifex.com/llk/scratch-legacy/web/).
 
 The next section discusses these requirements in detail and highlights all the Scratch projects on Transifex. When all the required translations are complete, contact the translation admin on the Scratch Team (translate@scratch.mit.edu) to start the process of adding the language to the menu.
-
-***
-
-### Next Page: [Scratch Projects on Transifex](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Scratch-Projects-on-Transifex)
-### Previous Page: [Editing Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Editing-Guide-for-Scratch-Translators)
 
 ***
 
