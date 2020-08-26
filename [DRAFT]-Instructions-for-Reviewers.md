@@ -2,7 +2,7 @@
 
 ***
 
-Reviewers play an important role in maintaining the accuracy and consistency of translations on Scratch. Therefore, anyone interested in becoming a reviewer should notify us using the [Scratch Translation Reviewer Form](https://forms.gle/xS4qxpMfgS2V2BYb8.).
+Reviewers play an important role in maintaining the accuracy and consistency of translations on Scratch. Therefore, anyone interested in becoming a reviewer should notify us using the [Scratch Translation Reviewer Form](https://forms.gle/XpKzvcoUotSEBtaS7).
 
 # Tips for Reviewers
 
