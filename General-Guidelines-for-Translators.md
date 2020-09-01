@@ -1,5 +1,5 @@
-* **Next Page:** [Instructions for Reviewers](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Instructions-for-Reviewers)
-* **Previous Page:** [Scratch Projects on Transifex](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Scratch-Projects-on-Transifex)
+* **Next Page:** [Instructions for Reviewers](https://github.com/LLK/scratch-l10n/wiki/Instructions-for-Reviewers)
+* **Previous Page:** [Scratch Projects on Transifex](https://github.com/LLK/scratch-l10n/wiki/Scratch-Projects-on-Transifex)
 
 ***
 
@@ -72,5 +72,5 @@ If the translators for your language are not already using a tool (such as Slack
 ***
 
 ### Other Sections:
-* [Editing Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Editing-Guide-for-Scratch-Translators)
-* [Getting Started](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Getting-Started)
+* [Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/Guide-for-Scratch-Translators)
+* [Getting Started](https://github.com/LLK/scratch-l10n/wiki/Getting-Started)
