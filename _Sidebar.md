@@ -1,7 +1,6 @@
 * [Home](https://github.com/LLK/scratch-l10n/wiki)
 * [Translator Guide](https://github.com/LLK/scratch-l10n/wiki/Guide-for-Scratch-Translators)
-  * [Getting Started](https://github.com/LLK/scratch-l10n/wiki/Guide-for-Scratch-Translators#getting-started)
-  * [Signing up for Transifex](http://bit.ly/TranslateScratchGuide)
+  * [Getting Started](https://github.com/LLK/scratch-l10n/wiki/Getting-Started)
   * [Translator Communication](https://github.com/LLK/scratch-l10n/wiki/Translator-communication)
   * [Translation Guidelines](https://github.com/LLK/scratch-l10n/wiki/Translation-Guidelines)
   * [Scratch Projects on Transifex](https://github.com/LLK/scratch-l10n/wiki/Scratch-Projects-on-Transifex)
