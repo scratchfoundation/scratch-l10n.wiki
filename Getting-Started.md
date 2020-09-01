@@ -1,5 +1,5 @@
 * **Next Page:** [Scratch Projects on Transifex](https://github.com/LLK/scratch-l10n/wiki/Scratch-Projects-on-Transifex)
-* **Previous Page:** [Editing Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/General-Guidelines-for-Translators)
+* **Previous Page:** [Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/General-Guidelines-for-Translators)
 
 ***
 
