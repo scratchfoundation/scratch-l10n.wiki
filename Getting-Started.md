@@ -1,5 +1,5 @@
-* **Next Page:** [Scratch Projects on Transifex](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Scratch-Projects-on-Transifex)
-* **Previous Page:** [Editing Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Editing-Guide-for-Scratch-Translators)
+* **Next Page:** [Scratch Projects on Transifex](https://github.com/LLK/scratch-l10n/wiki/Scratch-Projects-on-Transifex)
+* **Previous Page:** [Editing Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/General-Guidelines-for-Translators)
 
 ***
 
@@ -18,7 +18,7 @@ We use Transifex to enable anyone to translate the Scratch editor and website.
 4. **Explore**: Once you're on the team, you'll be able to translate all the Scratch Projects including the Scratch Website, Legacy and Videos. If you're unable to edit, try refreshing your page.
 
 # What to Translate First
-To get a language onto Scratch, we require the following projects to be translated in order to meet the [minimum requirements](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Scratch-Projects-on-Transifex#required-scratch-projects-on-transifex). When all the required translations are complete, contact the translation admin on the Scratch Team (translate@scratch.mit.edu) to start the process of adding the language to the menu! 
+To get a language onto Scratch, we require the following projects to be translated in order to meet the [minimum requirements](https://github.com/LLK/scratch-l10n/wiki/Scratch-Projects-on-Transifex#required-scratch-projects-on-transifex). When all the required translations are complete, contact the translation admin on the Scratch Team (translate@scratch.mit.edu) to start the process of adding the language to the menu! 
 
 ### [Scratch Editor](https://www.transifex.com/llk/scratch-editor/dashboard/)
 
@@ -38,5 +38,5 @@ Contains all the files we use for the existing/legacy website and Scratch 2.0 ed
 ***
 
 ### Other Sections:
-* [General Guidelines for Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-General-Guidelines-for-Translators)
-* [Instructions for Reviewers](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Instructions-for-Reviewers)
+* [General Guidelines for Translators](https://github.com/LLK/scratch-l10n/wiki/General-Guidelines-for-Translators)
+* [Instructions for Reviewers](https://github.com/LLK/scratch-l10n/wiki/Instructions-for-Reviewers)
