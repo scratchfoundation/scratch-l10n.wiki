@@ -1,5 +1,5 @@
-* **Next Page:** [General Guidelines for Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-General-Guidelines-for-Translators)
-* **Previous Page:** [Getting Started](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Getting-Started)
+* **Next Page:** [General Guidelines for Translators](https://github.com/LLK/scratch-l10n/wiki/General-Guidelines-for-Translators)
+* **Previous Page:** [Getting Started](https://github.com/LLK/scratch-l10n/wiki/Getting-Started)
 
 ***
 
@@ -41,5 +41,5 @@ Many of the Scratch Coding tutorials include additional dialog, for example, "We
 ***
 
 ### Other Sections:
-* [Editing Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Editing-Guide-for-Scratch-Translators)
-* [Instructions for Reviewers](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Instructions-for-Reviewers)
+* [Guide for Scratch Translators](https://github.com/LLK/scratch-l10n/wiki/Guide-for-Scratch-Translators)
+* [Instructions for Reviewers](https://github.com/LLK/scratch-l10n/wiki/Instructions-for-Reviewers)
