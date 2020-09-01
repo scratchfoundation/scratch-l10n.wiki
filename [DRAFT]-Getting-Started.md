@@ -18,7 +18,7 @@ We use Transifex to enable anyone to translate the Scratch editor and website.
 4. **Explore**: Once you're on the team, you'll be able to translate all the Scratch Projects including the Scratch Website, Legacy and Videos. If you're unable to edit, try refreshing your page.
 
 # What to Translate First
-To get a language onto Scratch, we require the following projects to be translated in order to meet the [minimum requirements](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Scratch-Projects-on-Transifex#required-scratch-projects-on-transifex): 
+To get a language onto Scratch, we require the following projects to be translated in order to meet the [minimum requirements](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Scratch-Projects-on-Transifex#required-scratch-projects-on-transifex). When all the required translations are complete, contact the translation admin on the Scratch Team (translate@scratch.mit.edu) to start the process of adding the language to the menu! 
 
 ### [Scratch Editor](https://www.transifex.com/llk/scratch-editor/dashboard/)
 
@@ -34,8 +34,6 @@ In addition to the projects above, we recommend translating the Scratch Legacy p
 
 ### [Scratch Legacy Website](https://www.transifex.com/llk/scratch-legacy/dashboard/)
 Contains all the files we use for the existing/legacy website and Scratch 2.0 editor. It is still used for some areas of the site, for example, user profiles, and studios. The resources that were for Scratch 2.0 are marked OBSOLETE and do not need to be translated at all. Translate the web resources that are related to profiles and studios/galleries: [web-js](https://www.transifex.com/llk/scratch-legacy/web-js/) and [web](https://www.transifex.com/llk/scratch-legacy/web/).
-
-The next section discusses these requirements in detail and highlights all the Scratch projects on Transifex. When all the required translations are complete, contact the translation admin on the Scratch Team (translate@scratch.mit.edu) to start the process of adding the language to the menu.
 
 ***
 
