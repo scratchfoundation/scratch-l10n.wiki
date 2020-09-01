@@ -7,7 +7,8 @@
 * [Developer Guide](https://github.com/LLK/scratch-l10n/wiki/Developer-Guide)
   * [Adding a language](https://github.com/LLK/scratch-l10n/wiki/Adding-a-language)
   * [Adding a new project to Transifex](https://github.com/LLK/scratch-l10n/wiki/Adding-a-project-on-Transifex)
-* [Guide for Organizations interested in translating to a new language](https://github.com/LLK/scratch-l10n/wiki/Guide-for-organizations-interested-in-translating-Scratch-into-a-new-language)
-* [Advice on localization and translation for other projects](https://github.com/LLK/scratch-l10n/wiki/Get-started-with-localization-&-translation-for-your-own-projects)
-* [Translating Scratch Coding Cards](https://github.com/LLK/scratch-l10n/wiki/Translating-Scratch-Coding-Cards)
-* [Translating the Scratch Help project](https://github.com/LLK/scratch-l10n/wiki/Translating-Scratch-Help)
+* Additional Resources
+  * [Translating Scratch Coding Cards](https://github.com/LLK/scratch-l10n/wiki/Translating-Scratch-Coding-Cards)
+  * [Translating the Scratch Help project](https://github.com/LLK/scratch-l10n/wiki/Translating-Scratch-Help)
+  * [Guide for Organizations interested in translating to a new language](https://github.com/LLK/scratch-l10n/wiki/Guide-for-organizations-interested-in-translating-Scratch-into-a-new-language)
+  * [Advice on localization and translation for other projects](https://github.com/LLK/scratch-l10n/wiki/Get-started-with-localization-&-translation-for-your-own-projects)
