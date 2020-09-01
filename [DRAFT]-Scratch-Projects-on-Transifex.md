@@ -29,8 +29,8 @@ Scratchers from your community will definitely find the site easier to use if th
 ## [Scratch 3.0 Videos](https://www.transifex.com/llk/scratch-videos/dashboard/)
 You can provide subtitles for the videos that are used in the tutorials. These are not required. In the future we will be looking at ways to have fully localized versions of the videos: screen recordings of the translated blocks and voice-over in the appropriate language. Contact translate@scratch.mit.edu if you would like to get involved, and provide any background you may have in video production.
 
-## [Scratch Help](https://www.transifex.com/llk/scratch-help/dashboard/) 
-This project contains the help articles from our FreshDesk knowledge base. You can see the help articles in context on the Contact Us page. After clicking the Get Help button, you can search for a term in the article to show a list of related articles. More information on how to translate this project can be found [here](https://github.com/LLK/scratch-l10n/wiki/Translating-Scratch-Help).
+## [Scratch Help](https://github.com/LLK/scratch-l10n/wiki/Translating-Scratch-Help) 
+This project contains the help articles from our FreshDesk knowledge base. You can see the help articles in context on the Contact Us page. After clicking the Get Help button, you can search for a term in the article to show a list of related articles.
 
 ## [Scratch Android](https://www.transifex.com/llk/scratch-android/dashboard/)
 The Scratch app for Android and ChromeOS is mostly a wrapper around the Scratch Editor. This project is for the additional user interface elements that are just part of the app. When the translations are 100% translated and reviewed they will be included in the next build of the app.
