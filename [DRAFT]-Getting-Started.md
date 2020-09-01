@@ -35,13 +35,6 @@ In addition to the projects above, we recommend translating the Scratch Legacy p
 ### [Scratch Legacy Website](https://www.transifex.com/llk/scratch-legacy/dashboard/)
 Contains all the files we use for the existing/legacy website and Scratch 2.0 editor. It is still used for some areas of the site, for example, user profiles, and studios. The resources that were for Scratch 2.0 are marked OBSOLETE and do not need to be translated at all. Translate the web resources that are related to profiles and studios/galleries: [web-js](https://www.transifex.com/llk/scratch-legacy/web-js/) and [web](https://www.transifex.com/llk/scratch-legacy/web/).
 
-**Note:** We use tags to help you find the ones that should still be translated:
-* **needed** tag: this tag is on all strings that are known to be used on the site
-* **profile** tag: strings on a user's profile page
-* **mystuff** tag: strings on a user's mystuff page
-* **studio** tag: strings used on studio pages
-* **classroom** tag: strings used on classroom pages for educator accounts. You would need to request an educator account and create a classroom to see these strings in use.
-
 The next section discusses these requirements in detail and highlights all the Scratch projects on Transifex. When all the required translations are complete, contact the translation admin on the Scratch Team (translate@scratch.mit.edu) to start the process of adding the language to the menu.
 
 ***
