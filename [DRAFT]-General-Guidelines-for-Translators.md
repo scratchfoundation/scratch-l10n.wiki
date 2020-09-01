@@ -13,9 +13,13 @@ We rank the importance of things to translate as follows:
 
 We recommend organizing your resource view by priority (descending). This will show you highest priority (double red arrow) resources first to translate. 
 
-In Scratch Legacy Website, we use the tag ‘needed’ to mark which strings need to be translated first. 
+**Note:** In Scratch Legacy Website, we use the tags to help you find strings that should still be translated:
+* **needed** tag: this tag is on all strings that are known to be used on the site
+* **profile** tag: strings on a user's profile page
+* **mystuff** tag: strings on a user's mystuff page
+* **studio** tag: strings used on studio pages
+* **classroom** tag: strings used on classroom pages for educator accounts. You would need to request an educator account and create a classroom to see these strings in use.
 
--insert screenshots-
 
 ## Placeholders
 There are several different styles of placeholders depending on the Scratch Project.
