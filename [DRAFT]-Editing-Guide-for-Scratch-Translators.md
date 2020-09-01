@@ -29,3 +29,7 @@ If you have any questions at all, please feel free to [email us](translate@scrat
 Many thanks,
 
 Scratch Team
+
+***
+
+* **Next Page:** [Getting Started](https://github.com/LLK/scratch-l10n/wiki/%5BDRAFT%5D-Getting-Started)
