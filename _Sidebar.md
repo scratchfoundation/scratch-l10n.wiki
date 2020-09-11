@@ -9,6 +9,7 @@
   * [Adding a new project to Transifex](https://github.com/LLK/scratch-l10n/wiki/Adding-a-project-on-Transifex)
 * Additional Resources
   * [Translating Scratch Coding Cards](https://github.com/LLK/scratch-l10n/wiki/Translating-Scratch-Coding-Cards)
+  * [Translation Schedule](https://github.com/LLK/scratch-l10n/wiki/Translation-Schedule)
   * [Translating the Scratch Help project](https://github.com/LLK/scratch-l10n/wiki/Translating-Scratch-Help)
   * [Translator Communication](https://github.com/LLK/scratch-l10n/wiki/Translator-Communication)
   * [Guide for Organizations interested in translating to a new language](https://github.com/LLK/scratch-l10n/wiki/Guide-for-organizations-interested-in-translating-Scratch-into-a-new-language)
