@@ -48,7 +48,7 @@ Use git to commit these changes and push them to your fork on a branch named som
 
 Then create a pull request and request review. Note that the PR should be set to merge to the `master` branch.
 
-When the PR looks good, merge it. Greenkeeper will automatically initiate updates to the packages that depend on `scratch-l10n`.
+When the PR looks good, merge it. Dependabot will automatically initiate updates to the packages that depend on `scratch-l10n`.
 
 ## Adding a new translation resource to the l10n repo
 
@@ -68,8 +68,8 @@ type = CHROME
 ## Cron Jobs
 There are two jobs that run on a schedule to sync translations. You can see the current status by viewing the [scratch-l10n pipelines on circleci.com](https://app.circleci.com/pipelines/github/LLK/scratch-l10n).
 
-### Weekly Editor and Website update
-CircleCI runs a weekly workflow called **weekly-tx-pull**. It pulls updates translations for the editor (scratch-gui) and the website (www), commits those updates and publishes an l10n update on npmjs.
+### Daily Editor and Website update
+CircleCI runs a weekly workflow called **daily-tx-pull**. It pulls updates translations for the editor (scratch-gui) and the website (www), commits those updates and publishes an l10n update on npmjs.
 
 If the job fails:
 1. Click the **Visit Job** button to view the failing workflow on circleCI.
@@ -85,3 +85,12 @@ If the job fails:
 2. Why did the job fail?
     * Invalid json file, or Test failure due to translation problem: work with ChrisG to fix the problem in transifex and notify translator
     * Transient network problem: e.g. bad gateway err 502. This can be ignored unless it has happened for two days in a row.
+
+## Fixing typos in translated strings
+When a source string is changed and pushed to transifex it invalidates all translations of the previous version of the string. If we've changed the meaning of the string or paragraph, that is the correct behavior. However, sometimes the change is to correct a typo in the English version, such as correcting a spelling error or missing punctuation. In those cases, usually the translator has translated the correct meaning, and it's frustrating to have to retranslate.
+
+In transifex it is possible to [modify a source string and keep the current translations](https://docs.transifex.com/projects/edit-source-strings#how-to-modify-a-source-string). Here is the process to update the source string without invalidating translations:
+1. Make the change in the code, commit and submit PR.
+1. When the PR is "good to merge", correct the source string in Transifex, selecting the option to **Save & Keep Translations** not Save Changes.
+1. Merge the PR.
+It's important that the code change and the edit on Transifex happen on the same day. New translations are pushed daily to Transifex. If both updates are in sync, the string will match and the automatic update will not invalidate any translations. If the strings do not match for any reason, the update will invalidate translations.
