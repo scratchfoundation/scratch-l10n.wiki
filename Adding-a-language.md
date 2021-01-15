@@ -13,8 +13,8 @@ _Note: always use the name of the language **as written in the language itself, 
 `react-intl` requires the predefined `locale-data` for any language being used. It defines the defaults for things like dates, numbers, etc. `react-intl` already defines locale-data for many of the world's languages. You can see the full list at https://unpkg.com/browse/react-intl@2.8.0/locale-data/ Note that it is by language code, the locale data files usually include regional variations as well. Also, locale-data was removed from react-intl in version 3, so we will need to refactor when we want to update.
 
 1. If the language is in `react-intl/locale-data`
-    * add an import for the language to `src/index.js`
-    * add the imported language to `localeData` for export.
+    * in `src/index.js`, add an import for the language
+    * `src/index.js`, add the imported language to `localeData` list for export
 2. If the language is not in `react-intl/locale-data` we need to define a custom locale for it. Since we don't actually have the resources to translate and maintain everything that is in a locale-data file, we usually pick a 'parent' locale and use that one.
     * Add an entry in `customLocales` in `src/supported-locales.js`. If the parent language is not obvious, or potentially a sensitive issue, just use English. There are very few places that Scratch uses this data in any case.
     * If the parent language is not one that is already in supported locales, add the import/export for it in `src/index.js`
