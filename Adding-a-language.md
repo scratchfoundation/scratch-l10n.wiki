@@ -1,3 +1,7 @@
+## Branch from master
+
+Create a branch named something like "add Ukrainian"
+
 ## Add the language to supported-locales.js
 1. Add an entry to the `locales` const.
 
