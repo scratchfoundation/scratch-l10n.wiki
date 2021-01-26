@@ -69,7 +69,7 @@ Now commit the remaining changes.
 You're now ready to review and merge the changes to scratch-l10n. The new release will be used in other repositories below.
 
 # Update scratch-blocks
-[scratch-blocks](https://github.com/LLK/scratch-blocks/) depends on scratch-l10n for the list of languages, but maintains it's own translation strings. When a new version of scratch-l10n is published that includes new languages, the l10n dependency in scratch-blocks must be updated. Follow the instructions in the [scratch-blocks wiki](https://github.com/LLK/scratch-blocks/wiki/Localization#adding-languages) to add languages to scratch-blocks.
+[scratch-blocks](https://github.com/LLK/scratch-blocks/) depends on scratch-l10n for the list of languages, but maintains its own translation strings. When a new version of scratch-l10n is published that includes new languages, the l10n dependency in scratch-blocks must be updated. Follow the instructions in the [scratch-blocks wiki](https://github.com/LLK/scratch-blocks/wiki/Localization#adding-languages) to add languages to scratch-blocks.
 
 # Update scratchr2_translations
 
