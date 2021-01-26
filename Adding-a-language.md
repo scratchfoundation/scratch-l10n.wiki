@@ -32,6 +32,8 @@ In `package.json`, increase the minor version number for the `version` key by on
 Now commit the changes so far, so that it will be easy to see just the code changes later.
 
 ## Pull updated language translations
+Make sure you have the transifex cli tool installed, and a valid TX_TOKEN in your environment.
+
 Use npm to run the script that pulls any new translations based on the languages in `supported-locales.js`.
 ```
 > npm run pull:editor
@@ -55,6 +57,8 @@ You're now ready to review and merge the changes to scratch-l10n. The new releas
 [scratch-blocks](https://github.com/LLK/scratch-blocks/) depends on scratch-l10n for the list of languages, but maintains it's own translation strings. When a new version of scratch-l10n is published that includes new languages, the l10n dependency in scratch-blocks must be updated. Follow the instructions in the [scratch-blocks wiki](https://github.com/LLK/scratch-blocks/wiki/Localization#adding-languages) to add languages to scratch-blocks.
 
 # Update scratchr2_translations
+Make sure you have the transifex cli tool installed, and a valid TX_TOKEN in your environment.
+
 Checkout scratchr2_translations and manually pull files associated with the new language:
 ```
 > cd legacy
