@@ -24,6 +24,10 @@ In general Scratch tries to avoid regional variations of languages. For example,
 1. Add a new entry to `localeMap` in `src/supported-locales.js`. Format is `'<browser-locale-string>': '<Transifex locale string>'`
 2. Add a new entry to the lang_map list in `.tx/config` [Note: we are moving away from the transifex command line tools, so eventually this will be unecessary]
 
+## Commit code changes
+
+Now commit the changes so far, so that it will be easy to see just the code changes later.
+
 ## Pull updated language translations
 Use npm to run the script that pulls any new translations based on the languages in `supported-locales.js`.
 ```
