@@ -24,6 +24,9 @@ In general Scratch tries to avoid regional variations of languages. For example,
 1. Add a new entry to `localeMap` in `src/supported-locales.js`. Format is `'<browser-locale-string>': '<Transifex locale string>'`
 2. Add a new entry to the lang_map list in `.tx/config` [Note: we are moving away from the transifex command line tools, so eventually this will be unecessary]
 
+## Bump minor version number
+In `package.json`, increase the minor version number for the `version` key by one. E.g., change "3.1.0" to "3.2.0". (The third number will be automatically replaced by npm when we merge to master.)
+
 ## Commit code changes
 
 Now commit the changes so far, so that it will be easy to see just the code changes later.
@@ -39,10 +42,12 @@ Test the translations
 ```
 > npm run test
 ```
-## Bump minor version number
-In `package.json`, increase the minor version number for the `version` key by one. E.g., change "3.1.0" to "3.2.0". (The third number will be automatically replaced by npm when we merge to master.)
 
-## Review and merge changes
+## Commit translation string updates
+
+Now commit the remaining changes.
+
+## Review and merge
 
 You're now ready to review and merge the changes to scratch-l10n. The new release will be used in other repositories below.
 
