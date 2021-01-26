@@ -1,3 +1,18 @@
+## Have a current transifex commandline setup
+
+If you need to install the `tx` commandline tool, run:
+
+```
+sudo pip install transifex-client
+```
+
+At times we have had to force pip to install to a specific newer version, using:
+```
+sudo pip install -Iv transifex-client==0.13.6
+```
+
+You should also make sure you have a valid `TX_TOKEN` value, either in your environment or ready to be put as a prefix to your `tx` commands.
+
 ## Branch from master
 
 Create a branch named something like "add Ukrainian"
