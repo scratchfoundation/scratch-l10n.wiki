@@ -57,14 +57,23 @@ You're now ready to review and merge the changes to scratch-l10n. The new releas
 [scratch-blocks](https://github.com/LLK/scratch-blocks/) depends on scratch-l10n for the list of languages, but maintains it's own translation strings. When a new version of scratch-l10n is published that includes new languages, the l10n dependency in scratch-blocks must be updated. Follow the instructions in the [scratch-blocks wiki](https://github.com/LLK/scratch-blocks/wiki/Localization#adding-languages) to add languages to scratch-blocks.
 
 # Update scratchr2_translations
+
+## Setup
+Checkout scratchr2_translations.
+
 Make sure you have the transifex cli tool installed, and a valid TX_TOKEN in your environment.
 
-Checkout scratchr2_translations and manually pull files associated with the new language:
+Makes sure you are on the master branch, and it is updated.
+
+Branch from master and name your branch something like "add-french".
+
+## Pull translations
+Manually pull files associated with the new language:
 ```
 > cd legacy
 > tx pull -l <lang-code>
 ```
-Then commit these changes.
+Then commit these changes and create a PR. Review and merge it.
 
 # Update Scratchr2
 The list of languages in scratchr2 must also be updated.
