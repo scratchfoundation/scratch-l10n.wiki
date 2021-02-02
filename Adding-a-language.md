@@ -47,7 +47,7 @@ In `package.json`, increase the minor version number for the `version` key by on
 Now commit the changes so far, so that it will be easy to see just the code changes later.
 
 ## Pull updated language translations
-Make sure you have the transifex cli tool installed, and a valid TX_TOKEN in your environment.
+Make sure you have the transifex cli tool installed, and a valid TX_TOKEN in your environment or on the commandline.
 
 Use npm to run the script that pulls any new translations based on the languages in `supported-locales.js`.
 ```
