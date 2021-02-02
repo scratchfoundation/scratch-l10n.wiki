@@ -91,8 +91,14 @@ Manually pull files associated with the new language:
 Then commit these changes and create a PR. Review and merge it.
 
 # Update Scratchr2
-The list of languages in scratchr2 must also be updated.
-Update `LANGUAGES` in `settings/base.py` using the information in `supported-locales.js`. Also update the version of scratchr2_translations to the one just committted.
+
+scratchr2 needs two changes:
+1. the list of languages in scratchr2 settings must be updated
+    * Update `LANGUAGES` in `settings/base.py` using the information in `supported-locales.js`. 
+2. the version of the scratchr2_translations subrepo must be updated to the one just committted
+    * in your local scratchr2, cd into the scratchr2_translations directory, checkout master, and pull from origin
+
+Make a PR with these changes, review and merge.
 
 # Update scratch-www if needed
 Www has it's own version of [custom-locales](https://github.com/LLK/scratch-www/blob/develop/custom-locales.json). If we needed to edit l10n custom-locales, make sure the same change is made on www.
