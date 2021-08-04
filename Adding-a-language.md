@@ -4,8 +4,8 @@
 
 You should have a valid `TX_TOKEN` set to your transifex API key, either in your environment or ready to be put as a prefix to your commands. If you do not have a personal transifex maintainer account, there is a Dev Transifex account. Look for the credentials (API key) in the team password vault.
 
-In general you should not need to install the transifex command line tools (python) as the l10n scripts use the transifex API.
-If you do want to install the `tx` commandline tool, run:
+You will need to install the transifex command line tools (python) for the scratchr2 update if you do not already have them. 
+To install the `tx` commandline tool, run:
 
 ```
 sudo pip install transifex-client
@@ -69,7 +69,7 @@ Test the translations
 
 ## Commit translation string updates
 
-Now commit the remaining changes.
+To avoid merge conflicts in other languages ignore or discard translation string updates that are modifications to existing language files. Now commit the remaining changes.
 
 ## Review and merge
 
