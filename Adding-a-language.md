@@ -2,7 +2,10 @@
 
 ## Have a current transifex commandline setup
 
-If you need to install the `tx` commandline tool, run:
+You should have a valid `TX_TOKEN` set to your transifex API key, either in your environment or ready to be put as a prefix to your commands. If you do not have a personal transifex maintainer account, there is a Dev Transifex account. Look for the credentials (API key) in the team password vault.
+
+In general you should not need to install the transifex command line tools (python) as the l10n scripts use the transifex API.
+If you do want to install the `tx` commandline tool, run:
 
 ```
 sudo pip install transifex-client
@@ -12,9 +15,6 @@ At times we have had to force pip to install to a specific newer version, using:
 ```
 sudo pip install -Iv transifex-client==0.13.6
 ```
-
-You should also make sure you have a valid `TX_TOKEN` value, either in your environment or ready to be put as a prefix to your `tx` commands.
-
 # Update scratch-l10n
 
 ## Branch from master
@@ -29,14 +29,17 @@ _Note: always use the name of the language **as written in the language itself, 
 2. Add an entry to the `rtlLocales` if the language is right-to-left.
 
 ## Add locale data for the language
-`react-intl` requires the predefined `locale-data` for any language being used. It defines the defaults for things like dates, numbers, etc. `react-intl` already defines locale-data for many of the world's languages. You can see the full list at https://unpkg.com/browse/react-intl@2.8.0/locale-data/ Note that it is by language code, the locale data files usually include regional variations as well. Also, locale-data was removed from react-intl in version 3, so we will need to refactor when we want to update.
+_Note: this will become obsolete when we upgrade to react-intl 3+ in the repositories that use scratch-l10n._
 
-1. If the language is in `react-intl/locale-data`
-    * in `src/index.js`, add an import for the language
-    * `src/index.js`, add the imported language to `localeData` list for export
-2. If the language is not in `react-intl/locale-data` we need to define a custom locale for it. Since we don't actually have the resources to translate and maintain everything that is in a locale-data file, we usually pick a 'parent' locale and use that one.
+`react-intl` requires the predefined `locale-data` for any language being used. It defines the defaults for things like dates, numbers, etc.
+scratch-l10n includes a copy of all the locale data (`src/locale-data/*`) from `react-intl@2.9`, the last version of react-intl that included locale-data.
+
+1. If the language is in `./locale-data`
+    * in `src/locale-data.js`, add an import for the language
+    * `src/locale-data.js`, add the imported language to `localeData` list for export
+2. If the language is not in `./locale-data` we need to define a custom locale for it. Since we don't actually have the resources to translate and maintain everything that is in a locale-data file, we usually pick a 'parent' locale and use that one.
     * Add an entry in `customLocales` in `src/supported-locales.js`. If the parent language is not obvious, or potentially a sensitive issue, just use English. There are very few places that Scratch uses this data in any case.
-    * If the parent language is not one that is already in supported locales, add the import/export for it in `src/index.js`
+    * If the parent language is not one that is already in supported locales, add the import/export for it in `src/locale-data.js`
 
 ## Handle regional variations
 In general Scratch tries to avoid regional variations of languages. For example, there is only one version of English, not en-US, eb-GB etc. If the language does have a country code, then the transifex locale will be in the form `lang_COUNTRY`. Browsers expect the locale to be in the form `lang-country` with a dash instead of underscore. We need to have a mapping between the two forms.
